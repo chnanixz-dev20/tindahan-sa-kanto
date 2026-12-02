@@ -1,0 +1,373 @@
+[gd_scene format=3 uid="uid://8po3u8jf80ea"]
+
+[ext_resource type="Script" uid="uid://bc3f05f1aicjd" path="res://scripts/daily_mission.gd" id="1_ig0l6"]
+[ext_resource type="Texture2D" uid="uid://85dc1mhy7koo" path="res://assets/board_mission.png" id="1_vdwvl"]
+[ext_resource type="Texture2D" uid="uid://du21b58qt54k0" path="res://assets/exit_mission.png" id="2_q427w"]
+[ext_resource type="Texture2D" uid="uid://bccq8adrbxdgx" path="res://assets/icon_board_mission.png" id="3_0vmtq"]
+[ext_resource type="Texture2D" uid="uid://cuh7h2d04dnuu" path="res://assets/boardset_mission.png" id="4_ig0l6"]
+[ext_resource type="Texture2D" uid="uid://yvgsnorrlrsy" path="res://assets/del_pressed.png" id="4_xkrtk"]
+[ext_resource type="Texture2D" uid="uid://bvxv5lulhc4ek" path="res://assets/empty_checkbox.png" id="5_fmkcq"]
+[ext_resource type="Texture2D" uid="uid://db3tmp4xkhi3m" path="res://assets/del_hover.png" id="5_n5hym"]
+[ext_resource type="Texture2D" uid="uid://bi7i2klq3r6u" path="res://assets/star2_icon.png" id="6_jfoua"]
+[ext_resource type="Texture2D" uid="uid://c7y87m8l15ptt" path="res://assets/progress_bar.png" id="7_jfoua"]
+[ext_resource type="Texture2D" uid="uid://dwnl2jkyt2qnp" path="res://assets/claim_normal_btn.png" id="7_u8n1a"]
+[ext_resource type="Texture2D" uid="uid://j2s2yc2nxm8k" path="res://assets/progress_active_bar.png" id="8_u8n1a"]
+[ext_resource type="Texture2D" uid="uid://dvvv1m8cd2q5o" path="res://assets/claim_focus_btn.png" id="8_xkrtk"]
+[ext_resource type="FontFile" uid="uid://cflke158fsm0y" path="res://font/Silkscreen-Regular.ttf" id="9_74b71"]
+[ext_resource type="Texture2D" uid="uid://b0ks3p6xw8lqr" path="res://assets/time_mission.png" id="9_n5hym"]
+
+[node name="DailyMission" type="Control" unique_id=2147037115]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ig0l6")
+
+[node name="DimBackground" type="ColorRect" parent="." unique_id=86657030]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="BoardTexture" type="TextureRect" parent="." unique_id=10426504]
+layout_mode = 0
+offset_left = 183.0
+offset_top = 58.0
+offset_right = 1383.0
+offset_bottom = 908.0
+texture = ExtResource("1_vdwvl")
+expand_mode = 1
+
+[node name="exitMission_btn" type="TextureButton" parent="." unique_id=743297133]
+layout_mode = 0
+offset_left = 1213.0
+offset_top = 64.0
+offset_right = 1349.0
+offset_bottom = 197.0
+texture_normal = ExtResource("2_q427w")
+texture_pressed = ExtResource("4_xkrtk")
+texture_hover = ExtResource("5_n5hym")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="iconboard_mission" type="TextureRect" parent="." unique_id=1301695346]
+layout_mode = 0
+offset_left = 329.0
+offset_top = 46.0
+offset_right = 554.0
+offset_bottom = 246.0
+texture = ExtResource("3_0vmtq")
+expand_mode = 1
+
+[node name="MissionBoardContainer" type="VBoxContainer" parent="." unique_id=1697628519]
+layout_mode = 0
+offset_left = 245.0
+offset_top = 250.0
+offset_right = 1320.0
+offset_bottom = 618.0
+theme_override_constants/separation = 23
+
+[node name="boardset1" type="TextureRect" parent="MissionBoardContainer" unique_id=1777649907]
+custom_minimum_size = Vector2(1, 150)
+layout_mode = 2
+texture = ExtResource("4_ig0l6")
+expand_mode = 1
+
+[node name="CheckBoxIcon" type="TextureRect" parent="MissionBoardContainer/boardset1" unique_id=1412001557]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 40.0
+offset_right = 111.0
+offset_bottom = 114.0
+texture = ExtResource("5_fmkcq")
+expand_mode = 1
+
+[node name="TaskLabel" type="Label" parent="MissionBoardContainer/boardset1" unique_id=379653740]
+layout_mode = 0
+offset_left = 156.0
+offset_top = 22.0
+offset_right = 209.0
+offset_bottom = 67.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 32
+text = "......"
+
+[node name="ProgressBar" type="TextureProgressBar" parent="MissionBoardContainer/boardset1" unique_id=1615002078]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 83.0
+offset_right = 415.0
+offset_bottom = 109.0
+nine_patch_stretch = true
+texture_under = ExtResource("7_jfoua")
+texture_progress = ExtResource("8_u8n1a")
+
+[node name="ProgressLabel" type="Label" parent="MissionBoardContainer/boardset1" unique_id=2137182855]
+layout_mode = 0
+offset_left = 420.0
+offset_top = 70.0
+offset_right = 469.0
+offset_bottom = 163.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 32
+text = "0/5
+"
+
+[node name="ExpIcon" type="TextureRect" parent="MissionBoardContainer/boardset1" unique_id=145513233]
+layout_mode = 0
+offset_left = 606.0
+offset_top = 41.0
+offset_right = 677.0
+offset_bottom = 112.0
+texture = ExtResource("6_jfoua")
+
+[node name="ExpIcon2" type="Label" parent="MissionBoardContainer/boardset1" unique_id=58035072]
+layout_mode = 0
+offset_left = 686.0
+offset_top = 55.0
+offset_right = 773.0
+offset_bottom = 100.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 24
+text = "30 XP"
+
+[node name="Claim_btn" type="TextureButton" parent="MissionBoardContainer/boardset1" unique_id=1188739198]
+layout_mode = 0
+offset_left = 826.0
+offset_top = 36.0
+offset_right = 1041.0
+offset_bottom = 111.0
+texture_normal = ExtResource("7_u8n1a")
+texture_disabled = ExtResource("8_xkrtk")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="claim_label" type="Label" parent="MissionBoardContainer/boardset1/Claim_btn" unique_id=1518611573]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.093
+offset_left = 55.0
+offset_top = 15.0
+offset_right = 133.005
+offset_bottom = 60.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 32
+text = "CLAIM"
+
+[node name="boardset2" type="TextureRect" parent="MissionBoardContainer" unique_id=962339872]
+custom_minimum_size = Vector2(1, 150)
+layout_mode = 2
+texture = ExtResource("4_ig0l6")
+expand_mode = 1
+
+[node name="CheckBoxIcon" type="TextureRect" parent="MissionBoardContainer/boardset2" unique_id=1481025379]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 40.0
+offset_right = 111.0
+offset_bottom = 114.0
+texture = ExtResource("5_fmkcq")
+expand_mode = 1
+
+[node name="TaskLabel" type="Label" parent="MissionBoardContainer/boardset2" unique_id=1114418064]
+layout_mode = 0
+offset_left = 156.0
+offset_top = 22.0
+offset_right = 209.0
+offset_bottom = 67.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 32
+text = "......"
+
+[node name="ProgressBar" type="TextureProgressBar" parent="MissionBoardContainer/boardset2" unique_id=2059053358]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 83.0
+offset_right = 415.0
+offset_bottom = 109.0
+nine_patch_stretch = true
+texture_under = ExtResource("7_jfoua")
+texture_progress = ExtResource("8_u8n1a")
+
+[node name="ProgressLabel" type="Label" parent="MissionBoardContainer/boardset2" unique_id=1855111747]
+layout_mode = 0
+offset_left = 420.0
+offset_top = 70.0
+offset_right = 469.0
+offset_bottom = 163.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 32
+text = "0/5
+"
+
+[node name="ExpIcon" type="TextureRect" parent="MissionBoardContainer/boardset2" unique_id=345090173]
+layout_mode = 0
+offset_left = 606.0
+offset_top = 41.0
+offset_right = 677.0
+offset_bottom = 112.0
+texture = ExtResource("6_jfoua")
+
+[node name="ExpIcon2" type="Label" parent="MissionBoardContainer/boardset2" unique_id=172053863]
+layout_mode = 0
+offset_left = 686.0
+offset_top = 55.0
+offset_right = 773.0
+offset_bottom = 100.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 24
+text = "30 XP"
+
+[node name="Claim_btn" type="TextureButton" parent="MissionBoardContainer/boardset2" unique_id=375231083]
+layout_mode = 0
+offset_left = 826.0
+offset_top = 36.0
+offset_right = 1041.0
+offset_bottom = 111.0
+texture_normal = ExtResource("7_u8n1a")
+texture_disabled = ExtResource("8_xkrtk")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="claim_label" type="Label" parent="MissionBoardContainer/boardset2/Claim_btn" unique_id=1197242075]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.093
+offset_left = 55.0
+offset_top = 15.0
+offset_right = 133.005
+offset_bottom = 60.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 32
+text = "CLAIM"
+
+[node name="boardset3" type="TextureRect" parent="MissionBoardContainer" unique_id=250164844]
+custom_minimum_size = Vector2(1, 150)
+layout_mode = 2
+texture = ExtResource("4_ig0l6")
+expand_mode = 1
+
+[node name="CheckBoxIcon" type="TextureRect" parent="MissionBoardContainer/boardset3" unique_id=1152613385]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 40.0
+offset_right = 111.0
+offset_bottom = 114.0
+texture = ExtResource("5_fmkcq")
+expand_mode = 1
+
+[node name="TaskLabel" type="Label" parent="MissionBoardContainer/boardset3" unique_id=733738418]
+layout_mode = 0
+offset_left = 156.0
+offset_top = 22.0
+offset_right = 209.0
+offset_bottom = 67.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 32
+text = "......"
+
+[node name="ProgressBar" type="TextureProgressBar" parent="MissionBoardContainer/boardset3" unique_id=1964667646]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 83.0
+offset_right = 415.0
+offset_bottom = 109.0
+nine_patch_stretch = true
+texture_under = ExtResource("7_jfoua")
+texture_progress = ExtResource("8_u8n1a")
+
+[node name="ProgressLabel" type="Label" parent="MissionBoardContainer/boardset3" unique_id=1437095327]
+layout_mode = 0
+offset_left = 420.0
+offset_top = 70.0
+offset_right = 469.0
+offset_bottom = 163.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 32
+text = "0/5
+"
+
+[node name="ExpIcon" type="TextureRect" parent="MissionBoardContainer/boardset3" unique_id=2033271329]
+layout_mode = 0
+offset_left = 606.0
+offset_top = 41.0
+offset_right = 677.0
+offset_bottom = 112.0
+texture = ExtResource("6_jfoua")
+
+[node name="ExpIcon2" type="Label" parent="MissionBoardContainer/boardset3" unique_id=18736061]
+layout_mode = 0
+offset_left = 686.0
+offset_top = 55.0
+offset_right = 773.0
+offset_bottom = 100.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 24
+text = "30 XP"
+
+[node name="Claim_btn" type="TextureButton" parent="MissionBoardContainer/boardset3" unique_id=771995522]
+layout_mode = 0
+offset_left = 826.0
+offset_top = 36.0
+offset_right = 1041.0
+offset_bottom = 111.0
+texture_normal = ExtResource("7_u8n1a")
+texture_disabled = ExtResource("8_xkrtk")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="claim_label" type="Label" parent="MissionBoardContainer/boardset3/Claim_btn" unique_id=1591420016]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.093
+offset_left = 55.0
+offset_top = 15.0
+offset_right = 133.005
+offset_bottom = 60.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 32
+text = "CLAIM"
+
+[node name="DescriptionMission" type="Label" parent="." unique_id=1583457584]
+layout_mode = 0
+offset_left = 568.0
+offset_top = 135.0
+offset_right = 1006.0
+offset_bottom = 218.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 60
+text = "DAILY MISSION"
+
+[node name="TimeBoard" type="TextureRect" parent="." unique_id=1717220538]
+layout_mode = 0
+offset_left = 463.0
+offset_top = 743.0
+offset_right = 1080.5
+offset_bottom = 846.0
+texture = ExtResource("4_ig0l6")
+expand_mode = 1
+
+[node name="TextureRect" type="TextureRect" parent="TimeBoard" unique_id=1227348433]
+layout_mode = 0
+offset_left = 87.0
+offset_top = 24.0
+offset_right = 142.0
+offset_bottom = 79.0
+texture = ExtResource("9_n5hym")
+expand_mode = 1
+
+[node name="TimeLabel" type="Label" parent="TimeBoard" unique_id=1296895092]
+layout_mode = 0
+offset_left = 168.0
+offset_top = 28.0
+offset_right = 410.0
+offset_bottom = 73.0
+theme_override_fonts/font = ExtResource("9_74b71")
+theme_override_font_sizes/font_size = 32
+text = "RESETS IN 00:00"

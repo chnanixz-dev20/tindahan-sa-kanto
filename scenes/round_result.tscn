@@ -1,0 +1,312 @@
+[gd_scene format=3 uid="uid://ie7prahhcwg"]
+
+[ext_resource type="Texture2D" uid="uid://dqbyly04ovgi3" path="res://assets/Result_Board.png" id="1_aqvf6"]
+[ext_resource type="Script" uid="uid://d0knj7ruhw4j6" path="res://scripts/round_result.gd" id="1_jqucw"]
+[ext_resource type="Texture2D" uid="uid://va42gf36hfyv" path="res://assets/header_banner.png" id="2_jqucw"]
+[ext_resource type="Texture2D" uid="uid://cjsafcxmyt64h" path="res://assets/EmptyStar.png" id="3_lry2s"]
+[ext_resource type="FontFile" uid="uid://cflke158fsm0y" path="res://font/Silkscreen-Regular.ttf" id="4_3kmcg"]
+[ext_resource type="Texture2D" uid="uid://cng4d7twhw5qc" path="res://assets/EarningsRow.png" id="4_rlcdp"]
+[ext_resource type="Texture2D" uid="uid://cr6ut5fs6m5qg" path="res://assets/CustomerServed.png" id="5_hxb7l"]
+[ext_resource type="Texture2D" uid="uid://cx2enaxh3jpe2" path="res://assets/XProw.png" id="6_wjaeu"]
+[ext_resource type="Texture2D" uid="uid://giuowjalhygp" path="res://assets/Replay_Button.png" id="8_mkmg5"]
+[ext_resource type="Texture2D" uid="uid://c5ji3wnd1xfnu" path="res://assets/backtomenu_btn.png" id="9_3kmcg"]
+[ext_resource type="Texture2D" uid="uid://cxis82eh2eoe" path="res://assets/continue_pressd.png" id="9_mkmg5"]
+[ext_resource type="Texture2D" uid="uid://b36cmyx8p8v7u" path="res://assets/continue_board.png" id="9_o4hj5"]
+[ext_resource type="Texture2D" uid="uid://drdomd1sjpkab" path="res://assets/continue_hover.png" id="10_3kmcg"]
+[ext_resource type="Texture2D" uid="uid://cfj42dmk7xs4r" path="res://assets/play_continue.png" id="12_cf5mk"]
+[ext_resource type="Texture2D" uid="uid://qwvkawnrqd3l" path="res://assets/replay_pressed.png" id="12_o4hj5"]
+[ext_resource type="Texture2D" uid="uid://ivkg5jlqxxu7" path="res://assets/replay_hover.png" id="13_cf5mk"]
+[ext_resource type="Texture2D" uid="uid://c02smjlaf2ia0" path="res://assets/backtomenu_pressed.png" id="15_dktmi"]
+[ext_resource type="Texture2D" uid="uid://cevyx7o4b2uol" path="res://assets/replay_icon.png" id="16_cf5mk"]
+[ext_resource type="Texture2D" uid="uid://civtcbaaqpkdv" path="res://assets/backtomenu_hover.png" id="16_cicqk"]
+
+[node name="RoundResult" type="Control" unique_id=305029231]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jqucw")
+
+[node name="DimBackground" type="ColorRect" parent="." unique_id=1584939053]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6666667)
+
+[node name="ResultBoard" type="TextureRect" parent="." unique_id=1611980670]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -318.0
+offset_top = -229.0
+offset_right = 694.0
+offset_bottom = 489.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("1_aqvf6")
+expand_mode = 1
+
+[node name="HeaderBanner" type="TextureRect" parent="ResultBoard" unique_id=1189127276]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -433.0
+offset_top = -112.0
+offset_right = 433.0
+offset_bottom = 37.0
+grow_horizontal = 2
+texture = ExtResource("2_jqucw")
+
+[node name="BannerLabel" type="Label" parent="ResultBoard/HeaderBanner" unique_id=2013483804]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -354.5
+offset_top = 29.0
+offset_right = 354.5
+offset_bottom = 122.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("4_3kmcg")
+theme_override_font_sizes/font_size = 68
+text = "ROUND DESCRIPTION"
+
+[node name="StarsRow" type="Control" parent="ResultBoard" unique_id=116501676]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -298.0
+offset_top = 18.0
+offset_right = 298.0
+offset_bottom = 318.0
+grow_horizontal = 2
+
+[node name="Star1" type="TextureRect" parent="ResultBoard/StarsRow" unique_id=182921598]
+custom_minimum_size = Vector2(150, 100)
+layout_mode = 0
+offset_left = 31.0
+offset_top = 26.0
+offset_right = 181.0
+offset_bottom = 176.0
+texture = ExtResource("3_lry2s")
+expand_mode = 1
+
+[node name="Star3" type="TextureRect" parent="ResultBoard/StarsRow" unique_id=1169733289]
+layout_mode = 0
+offset_left = 219.0
+offset_right = 394.0
+offset_bottom = 180.0
+texture = ExtResource("3_lry2s")
+expand_mode = 1
+
+[node name="Star2" type="TextureRect" parent="ResultBoard/StarsRow" unique_id=1110661641]
+layout_mode = 0
+offset_left = 434.0
+offset_top = 26.0
+offset_right = 584.0
+offset_bottom = 176.0
+texture = ExtResource("3_lry2s")
+expand_mode = 1
+
+[node name="StatsContainer" type="VBoxContainer" parent="ResultBoard" unique_id=230799460]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -371.5
+offset_top = -163.5
+offset_right = 371.5
+offset_bottom = 163.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = -2
+
+[node name="EarningsRow" type="TextureRect" parent="ResultBoard/StatsContainer" unique_id=1256519023]
+custom_minimum_size = Vector2(940, 105)
+layout_mode = 2
+texture = ExtResource("4_rlcdp")
+expand_mode = 1
+
+[node name="EarningValue" type="Label" parent="ResultBoard/StatsContainer/EarningsRow" unique_id=409333945]
+layout_mode = 0
+offset_left = 203.0
+offset_top = 26.5
+offset_right = 369.0
+offset_bottom = 81.5
+theme_override_fonts/font = ExtResource("4_3kmcg")
+theme_override_font_sizes/font_size = 40
+text = "Earnings"
+
+[node name="TotalEarningsLabel" type="Label" parent="ResultBoard/StatsContainer/EarningsRow" unique_id=1144765965]
+layout_mode = 0
+offset_left = 785.4285
+offset_top = 25.928623
+offset_right = 907.4285
+offset_bottom = 81.92862
+theme_override_fonts/font = ExtResource("4_3kmcg")
+theme_override_font_sizes/font_size = 33
+text = "₱ = 00"
+
+[node name="ServedRow" type="TextureRect" parent="ResultBoard/StatsContainer" unique_id=168544718]
+custom_minimum_size = Vector2(940, 105)
+layout_mode = 2
+texture = ExtResource("5_hxb7l")
+expand_mode = 1
+
+[node name="ServedValue" type="Label" parent="ResultBoard/StatsContainer/ServedRow" unique_id=745877175]
+layout_mode = 0
+offset_left = 203.0
+offset_top = 26.5
+offset_right = 534.0
+offset_bottom = 81.5
+theme_override_fonts/font = ExtResource("4_3kmcg")
+theme_override_font_sizes/font_size = 40
+text = "Customer Served"
+
+[node name="TotalServedLabel" type="Label" parent="ResultBoard/StatsContainer/ServedRow" unique_id=1082073144]
+layout_mode = 0
+offset_left = 786.0
+offset_top = 26.5
+offset_right = 899.0
+offset_bottom = 82.5
+theme_override_fonts/font = ExtResource("4_3kmcg")
+theme_override_font_sizes/font_size = 40
+text = "0/0"
+
+[node name="XPRow" type="TextureRect" parent="ResultBoard/StatsContainer" unique_id=608906231]
+custom_minimum_size = Vector2(940, 105)
+layout_mode = 2
+texture = ExtResource("6_wjaeu")
+expand_mode = 1
+
+[node name="XPValue" type="Label" parent="ResultBoard/StatsContainer/XPRow" unique_id=991714746]
+layout_mode = 0
+offset_left = 203.0
+offset_top = 26.5
+offset_right = 400.0
+offset_bottom = 81.5
+theme_override_fonts/font = ExtResource("4_3kmcg")
+theme_override_font_sizes/font_size = 40
+text = "XP Earned"
+
+[node name="XPEarnedLabel" type="Label" parent="ResultBoard/StatsContainer/XPRow" unique_id=95199158]
+layout_mode = 0
+offset_left = 756.0
+offset_top = 26.5
+offset_right = 885.0
+offset_bottom = 82.5
+theme_override_fonts/font = ExtResource("4_3kmcg")
+theme_override_font_sizes/font_size = 33
+text = "+00 XP"
+
+[node name="ButtonsContainer" type="Control" parent="ResultBoard" unique_id=1406771596]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -456.0
+offset_top = -207.0
+offset_right = 444.0
+offset_bottom = 27.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="NextRound_btn" type="TextureButton" parent="ResultBoard/ButtonsContainer" unique_id=1795897850]
+layout_mode = 0
+offset_left = 158.0
+offset_right = 758.0
+offset_bottom = 130.0
+texture_normal = ExtResource("9_o4hj5")
+texture_pressed = ExtResource("9_mkmg5")
+texture_hover = ExtResource("10_3kmcg")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="NextRoundLabel" type="Label" parent="ResultBoard/ButtonsContainer/NextRound_btn" unique_id=1382397743]
+layout_mode = 0
+offset_left = 146.28574
+offset_top = 27.571516
+offset_right = 515.28577
+offset_bottom = 96.57152
+theme_override_fonts/font = ExtResource("4_3kmcg")
+theme_override_font_sizes/font_size = 50
+text = "NEXT ROUND"
+
+[node name="ContinueIcon" type="TextureRect" parent="ResultBoard/ButtonsContainer/NextRound_btn" unique_id=344609781]
+layout_mode = 0
+offset_left = 73.428604
+offset_top = 34.714355
+offset_right = 133.4286
+offset_bottom = 94.714355
+texture = ExtResource("12_cf5mk")
+expand_mode = 1
+
+[node name="ButtomButtons" type="HBoxContainer" parent="ResultBoard/ButtonsContainer" unique_id=1523492961]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 134.0
+offset_right = 956.0
+offset_bottom = 234.0
+
+[node name="Replay_btn" type="TextureButton" parent="ResultBoard/ButtonsContainer/ButtomButtons" unique_id=1793263865]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+texture_normal = ExtResource("8_mkmg5")
+texture_pressed = ExtResource("12_o4hj5")
+texture_hover = ExtResource("13_cf5mk")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="ReplayLabel" type="Label" parent="ResultBoard/ButtonsContainer/ButtomButtons/Replay_btn" unique_id=748978591]
+layout_mode = 0
+offset_left = 162.0
+offset_top = 23.0
+offset_right = 306.0
+offset_bottom = 78.0
+theme_override_fonts/font = ExtResource("4_3kmcg")
+theme_override_font_sizes/font_size = 40
+text = "REPLAY"
+
+[node name="TextureRect" type="TextureRect" parent="ResultBoard/ButtonsContainer/ButtomButtons/Replay_btn" unique_id=83357530]
+layout_mode = 0
+offset_left = 78.28569
+offset_top = 17.85728
+offset_right = 140.28569
+offset_bottom = 82.857285
+texture = ExtResource("16_cf5mk")
+expand_mode = 1
+
+[node name="Menu_btn" type="TextureButton" parent="ResultBoard/ButtonsContainer/ButtomButtons" unique_id=1672848870]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+texture_normal = ExtResource("9_3kmcg")
+texture_pressed = ExtResource("15_dktmi")
+texture_hover = ExtResource("16_cicqk")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="MenuLabel" type="Label" parent="ResultBoard/ButtonsContainer/ButtomButtons/Menu_btn" unique_id=605001189]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 28.0
+offset_right = 374.0
+offset_bottom = 75.0
+theme_override_fonts/font = ExtResource("4_3kmcg")
+theme_override_font_sizes/font_size = 29
+text = "BACK TO MENU"

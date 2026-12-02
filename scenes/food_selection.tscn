@@ -1,0 +1,1788 @@
+[gd_scene format=3 uid="uid://p4ntlg5qxxbs"]
+
+[ext_resource type="Texture2D" uid="uid://bjwactqorholo" path="res://assets/fishball.png" id="1_8v2vg"]
+[ext_resource type="Script" uid="uid://du7uwidsys863" path="res://scripts/food_selection.gd" id="1_cla6h"]
+[ext_resource type="Texture2D" uid="uid://bj5d2iru21oif" path="res://assets/tempura.png" id="2_4vnoj"]
+[ext_resource type="Texture2D" uid="uid://uemfl41hw3si" path="res://assets/kwekkwek.png" id="3_blo7p"]
+[ext_resource type="Texture2D" uid="uid://jtrh7gptiy3j" path="res://assets/Kikiam.png" id="4_ec53a"]
+[ext_resource type="Texture2D" uid="uid://cgr5hk0y6kmr4" path="res://assets/isaw.png" id="5_a2uxs"]
+[ext_resource type="Texture2D" uid="uid://bxjh0e65ber2k" path="res://assets/FoodPanel.png" id="6_cfxhy"]
+[ext_resource type="Texture2D" uid="uid://c0bi5jrv7eics" path="res://assets/chickenfeet.png" id="6_jvk24"]
+[ext_resource type="Texture2D" uid="uid://delwgv7mfmcqs" path="res://assets/hotdogballs.png" id="7_aepct"]
+[ext_resource type="Texture2D" uid="uid://ojtrglncmyhr" path="res://assets/Buko Palamig.png" id="8_ec53a"]
+[ext_resource type="Texture2D" uid="uid://bmr6iwt46uo6e" path="res://scenes/GlowBorder.png" id="8_p471o"]
+[ext_resource type="Texture2D" uid="uid://bsaay7ysc4bg8" path="res://assets/Blue Lemonade Palamig.png" id="9_a2uxs"]
+[ext_resource type="Texture2D" uid="uid://c5v2iiqpra15o" path="res://assets/off_equip.png" id="9_duxd3"]
+[ext_resource type="Texture2D" uid="uid://5q7b0l3s1luj" path="res://assets/checkbadge.png" id="10_0ny1o"]
+[ext_resource type="Texture2D" uid="uid://cna0m4p8lgmo" path="res://assets/Gulaman Palamig.png" id="10_jvk24"]
+[ext_resource type="Texture2D" uid="uid://w8h5psa1pwf2" path="res://assets/lockskin.png" id="11_j01l2"]
+[ext_resource type="Texture2D" uid="uid://dmi2tj63lvio4" path="res://assets/Banana cue.png" id="11_xfl02"]
+[ext_resource type="Texture2D" uid="uid://cn0g322v07b00" path="res://assets/camotecue2.png" id="12_13f26"]
+[ext_resource type="Texture2D" uid="uid://fu7kxevad3i7" path="res://assets/turon.png" id="13_kyidf"]
+[ext_resource type="Texture2D" uid="uid://df5kvac1wt08i" path="res://assets/kutsinta.png" id="14_ovmfd"]
+[ext_resource type="Texture2D" uid="uid://df130iu1ckxi6" path="res://assets/normalstart_btn.png" id="15_yy4ak"]
+[ext_resource type="Texture2D" uid="uid://c3gblnoul6e6w" path="res://assets/pressedstart_btn.png" id="16_cla6h"]
+[ext_resource type="Texture2D" uid="uid://h6wmym60fhv1" path="res://assets/hoverstart_btn.png" id="17_eye7l"]
+[ext_resource type="Texture2D" uid="uid://bcl6e5dca0tau" path="res://assets/focusstart_btn.png" id="18_oj5up"]
+[ext_resource type="Texture2D" uid="uid://c0x0yqsekgml8" path="res://assets/board_foodselection.png" id="20_eye7l"]
+[ext_resource type="Texture2D" uid="uid://be6lkfp6d8byy" path="res://assets/HeadBanner.png" id="21_peqxy"]
+[ext_resource type="FontFile" uid="uid://o64lgo3fe1pc" path="res://font/Silkscreen-Bold.ttf" id="22_cfxhy"]
+[ext_resource type="Texture2D" uid="uid://b36cmyx8p8v7u" path="res://assets/continue_board.png" id="23_excby"]
+
+[node name="FoodSelection" type="Control" unique_id=1178727094]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cla6h")
+
+[node name="DimBackground" type="ColorRect" parent="." unique_id=605689604]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.627451)
+
+[node name="Board" type="NinePatchRect" parent="." unique_id=207331013]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -550.0
+offset_top = -400.0
+offset_right = 550.0
+offset_bottom = 400.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("20_eye7l")
+patch_margin_left = 55
+patch_margin_top = 55
+patch_margin_right = 55
+patch_margin_bottom = 55
+
+[node name="HeadBanner" type="TextureRect" parent="Board" unique_id=438463369]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -350.0
+offset_top = -27.0
+offset_right = 350.0
+offset_bottom = 73.0
+grow_horizontal = 2
+texture = ExtResource("21_peqxy")
+expand_mode = 1
+
+[node name="TitleBanner" type="Label" parent="Board/HeadBanner" unique_id=819653685]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 22.0
+offset_right = 674.0
+offset_bottom = 78.0
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 42
+text = "PREPARE YOUR STALL"
+
+[node name="LevelBadge" type="TextureRect" parent="Board" unique_id=1857405943]
+layout_mode = 0
+offset_left = 40.0
+offset_top = -27.0
+offset_right = 190.0
+offset_bottom = 53.0
+texture = ExtResource("23_excby")
+expand_mode = 1
+
+[node name="LevelLabel" type="Label" parent="Board/LevelBadge" unique_id=1335780226]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 22.0
+offset_right = 116.0
+offset_bottom = 55.0
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 24
+text = "LVL 0"
+
+[node name="SlotCountBadge" type="TextureRect" parent="Board" unique_id=892268014]
+layout_mode = 0
+offset_left = 900.0
+offset_top = -27.0
+offset_right = 1050.0
+offset_bottom = 53.0
+texture = ExtResource("23_excby")
+expand_mode = 1
+
+[node name="SlotCountLabel" type="Label" parent="Board/SlotCountBadge" unique_id=34301899]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 22.0
+offset_right = 116.0
+offset_bottom = 55.0
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 14
+text = "SLOT 0/0"
+
+[node name="FoodPanel" type="NinePatchRect" parent="Board" unique_id=1851303840]
+custom_minimum_size = Vector2(400, 600)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 96.0
+offset_right = 440.0
+offset_bottom = 696.0
+texture = ExtResource("6_cfxhy")
+patch_margin_left = 24
+patch_margin_top = 110
+patch_margin_right = 24
+patch_margin_bottom = 24
+
+[node name="FoodLabel" type="Label" parent="Board/FoodPanel" unique_id=1990078760]
+layout_mode = 0
+offset_left = 53.0
+offset_top = 22.0
+offset_right = 272.0
+offset_bottom = 65.0
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 31
+text = "TUSOK-TUSOK"
+
+[node name="FoodContainer" type="GridContainer" parent="Board/FoodPanel" unique_id=1580327733]
+layout_mode = 0
+offset_left = 59.0
+offset_top = 86.0
+offset_right = 559.0
+offset_bottom = 1160.0
+theme_override_constants/h_separation = 72
+theme_override_constants/v_separation = 10
+columns = 2
+
+[node name="Fish Ball" type="TextureButton" parent="Board/FoodPanel/FoodContainer" unique_id=265715213]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("1_8v2vg")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/FoodPanel/FoodContainer/Fish Ball" unique_id=447898070]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -42.5
+offset_right = 75.0
+offset_bottom = 42.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Fish Ball" unique_id=1414302686]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Fish Ball/PriceBadge" unique_id=1561877896]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Fish Ball" unique_id=411032776]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/FoodPanel/FoodContainer/Fish Ball" unique_id=1441345814]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Fish Ball/LockOverlay" unique_id=1761016690]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Fish Ball/LockOverlay" unique_id=1492260849]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -50.0
+offset_right = 18.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Fish Ball/LockOverlay/ReqLevelBadge" unique_id=871943592]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 3.0
+offset_right = 45.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="Tempura" type="TextureButton" parent="Board/FoodPanel/FoodContainer" unique_id=1950555036]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("2_4vnoj")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/FoodPanel/FoodContainer/Tempura" unique_id=1656192723]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -42.5
+offset_right = 75.0
+offset_bottom = 42.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Tempura" unique_id=652763610]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Tempura/PriceBadge" unique_id=1831936692]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Tempura" unique_id=1368260685]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/FoodPanel/FoodContainer/Tempura" unique_id=1242992934]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Tempura/LockOverlay" unique_id=539449285]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Tempura/LockOverlay" unique_id=1266649968]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -50.0
+offset_right = 18.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Tempura/LockOverlay/ReqLevelBadge" unique_id=782292060]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 3.0
+offset_right = 45.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="Kwek-Kwek" type="TextureButton" parent="Board/FoodPanel/FoodContainer" unique_id=1156420820]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("3_blo7p")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/FoodPanel/FoodContainer/Kwek-Kwek" unique_id=970519064]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -42.5
+offset_right = 75.0
+offset_bottom = 42.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Kwek-Kwek" unique_id=1926505664]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Kwek-Kwek/PriceBadge" unique_id=1520507469]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Kwek-Kwek" unique_id=69869280]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/FoodPanel/FoodContainer/Kwek-Kwek" unique_id=399987636]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Kwek-Kwek/LockOverlay" unique_id=1725962894]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Kwek-Kwek/LockOverlay" unique_id=1126930678]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -50.0
+offset_right = 18.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Kwek-Kwek/LockOverlay/ReqLevelBadge" unique_id=697265349]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 3.0
+offset_right = 45.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="Kikiam" type="TextureButton" parent="Board/FoodPanel/FoodContainer" unique_id=726173215]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("4_ec53a")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/FoodPanel/FoodContainer/Kikiam" unique_id=457447342]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -42.5
+offset_right = 75.0
+offset_bottom = 42.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Kikiam" unique_id=802911009]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Kikiam/PriceBadge" unique_id=1493102302]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Kikiam" unique_id=195248582]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/FoodPanel/FoodContainer/Kikiam" unique_id=607146768]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Kikiam/LockOverlay" unique_id=1241064058]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Kikiam/LockOverlay" unique_id=1259327453]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -50.0
+offset_right = 18.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Kikiam/LockOverlay/ReqLevelBadge" unique_id=553515480]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 3.0
+offset_right = 42.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="Isaw" type="TextureButton" parent="Board/FoodPanel/FoodContainer" unique_id=871619069]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("5_a2uxs")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/FoodPanel/FoodContainer/Isaw" unique_id=2050670657]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -42.5
+offset_right = 75.0
+offset_bottom = 42.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Isaw" unique_id=560973644]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Isaw/PriceBadge" unique_id=142848224]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Isaw" unique_id=1866350240]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/FoodPanel/FoodContainer/Isaw" unique_id=1181727500]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Isaw/LockOverlay" unique_id=1600316480]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Isaw/LockOverlay" unique_id=2130948909]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -50.0
+offset_right = 18.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Isaw/LockOverlay/ReqLevelBadge" unique_id=99539701]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 3.0
+offset_right = 41.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="Chicken Feet" type="TextureButton" parent="Board/FoodPanel/FoodContainer" unique_id=851620538]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("6_jvk24")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/FoodPanel/FoodContainer/Chicken Feet" unique_id=81769878]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -42.5
+offset_right = 75.0
+offset_bottom = 42.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Chicken Feet" unique_id=467052114]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Chicken Feet/PriceBadge" unique_id=808290370]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Chicken Feet" unique_id=1290702009]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/FoodPanel/FoodContainer/Chicken Feet" unique_id=1629084574]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Chicken Feet/LockOverlay" unique_id=842336715]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Chicken Feet/LockOverlay" unique_id=865387182]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -50.0
+offset_right = 18.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Chicken Feet/LockOverlay/ReqLevelBadge" unique_id=286847354]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 3.0
+offset_right = 41.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="Hotdog Balls" type="TextureButton" parent="Board/FoodPanel/FoodContainer" unique_id=692891909]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("7_aepct")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/FoodPanel/FoodContainer/Hotdog Balls" unique_id=1806130875]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -42.5
+offset_right = 75.0
+offset_bottom = 42.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Hotdog Balls" unique_id=366999888]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Hotdog Balls/PriceBadge" unique_id=1705009055]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Hotdog Balls" unique_id=1069053014]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/FoodPanel/FoodContainer/Hotdog Balls" unique_id=1212755091]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Hotdog Balls/LockOverlay" unique_id=1300661282]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/FoodPanel/FoodContainer/Hotdog Balls/LockOverlay" unique_id=1570250004]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -50.0
+offset_right = 18.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/FoodPanel/FoodContainer/Hotdog Balls/LockOverlay/ReqLevelBadge" unique_id=676802941]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 3.0
+offset_right = 42.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="DrinkPanel" type="NinePatchRect" parent="Board" unique_id=471513307]
+custom_minimum_size = Vector2(0, 600)
+layout_mode = 0
+offset_left = 463.0
+offset_top = 96.0
+offset_right = 713.0
+offset_bottom = 696.0
+texture = ExtResource("6_cfxhy")
+patch_margin_left = 24
+patch_margin_top = 110
+patch_margin_right = 24
+patch_margin_bottom = 24
+
+[node name="DrinkLabel" type="Label" parent="Board/DrinkPanel" unique_id=319358623]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 25.0
+offset_right = 267.0
+offset_bottom = 68.0
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 27
+text = "PALAMIG"
+
+[node name="DrinkContainer" type="GridContainer" parent="Board/DrinkPanel" unique_id=15935384]
+layout_mode = 0
+offset_left = 67.0
+offset_top = 103.0
+offset_right = 217.0
+offset_bottom = 483.0
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 29
+
+[node name="Buko Juice" type="TextureButton" parent="Board/DrinkPanel/DrinkContainer" unique_id=232197406]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("8_ec53a")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/DrinkPanel/DrinkContainer/Buko Juice" unique_id=736321107]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -60.0
+offset_right = 75.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/DrinkPanel/DrinkContainer/Buko Juice" unique_id=1604905563]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/DrinkPanel/DrinkContainer/Buko Juice/PriceBadge" unique_id=1990183968]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/DrinkPanel/DrinkContainer/Buko Juice" unique_id=1777025050]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/DrinkPanel/DrinkContainer/Buko Juice" unique_id=2059895209]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/DrinkPanel/DrinkContainer/Buko Juice/LockOverlay" unique_id=2117611226]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/DrinkPanel/DrinkContainer/Buko Juice/LockOverlay" unique_id=124484429]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -50.0
+offset_right = 18.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/DrinkPanel/DrinkContainer/Buko Juice/LockOverlay/ReqLevelBadge" unique_id=631789502]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 3.0
+offset_right = 45.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="Blue Lemonade" type="TextureButton" parent="Board/DrinkPanel/DrinkContainer" unique_id=1115956687]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("9_a2uxs")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/DrinkPanel/DrinkContainer/Blue Lemonade" unique_id=1658507293]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -60.0
+offset_right = 75.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/DrinkPanel/DrinkContainer/Blue Lemonade" unique_id=1763761645]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/DrinkPanel/DrinkContainer/Blue Lemonade/PriceBadge" unique_id=653590835]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/DrinkPanel/DrinkContainer/Blue Lemonade" unique_id=1599821706]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/DrinkPanel/DrinkContainer/Blue Lemonade" unique_id=1516327886]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/DrinkPanel/DrinkContainer/Blue Lemonade/LockOverlay" unique_id=854816138]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/DrinkPanel/DrinkContainer/Blue Lemonade/LockOverlay" unique_id=1934128863]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -50.0
+offset_right = 18.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/DrinkPanel/DrinkContainer/Blue Lemonade/LockOverlay/ReqLevelBadge" unique_id=457354088]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 3.0
+offset_right = 45.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="Gulaman Palamig" type="TextureButton" parent="Board/DrinkPanel/DrinkContainer" unique_id=501698541]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("10_jvk24")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/DrinkPanel/DrinkContainer/Gulaman Palamig" unique_id=454793950]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -60.0
+offset_right = 75.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/DrinkPanel/DrinkContainer/Gulaman Palamig" unique_id=213331492]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/DrinkPanel/DrinkContainer/Gulaman Palamig/PriceBadge" unique_id=1792928035]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/DrinkPanel/DrinkContainer/Gulaman Palamig" unique_id=418228322]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/DrinkPanel/DrinkContainer/Gulaman Palamig" unique_id=863816086]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/DrinkPanel/DrinkContainer/Gulaman Palamig/LockOverlay" unique_id=1317461311]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/DrinkPanel/DrinkContainer/Gulaman Palamig/LockOverlay" unique_id=432410557]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -50.0
+offset_right = 18.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/DrinkPanel/DrinkContainer/Gulaman Palamig/LockOverlay/ReqLevelBadge" unique_id=523760785]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 3.0
+offset_right = 42.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="DessertPanel" type="NinePatchRect" parent="Board" unique_id=1597971069]
+custom_minimum_size = Vector2(0, 600)
+layout_mode = 0
+offset_left = 740.0
+offset_top = 96.0
+offset_right = 1060.0
+offset_bottom = 696.0
+texture = ExtResource("6_cfxhy")
+patch_margin_left = 24
+patch_margin_top = 110
+patch_margin_right = 24
+patch_margin_bottom = 24
+
+[node name="DessertLabel" type="Label" parent="Board/DessertPanel" unique_id=1977144468]
+layout_mode = 0
+offset_left = 53.0
+offset_top = 22.0
+offset_right = 272.0
+offset_bottom = 65.0
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 33
+text = "DESSERTS"
+
+[node name="DessertContainer" type="GridContainer" parent="Board/DessertPanel" unique_id=1072855011]
+layout_mode = 0
+offset_left = 101.0
+offset_top = 96.0
+offset_right = 411.0
+offset_bottom = 588.0
+theme_override_constants/h_separation = 1
+theme_override_constants/v_separation = 12
+
+[node name="Banana Cue" type="TextureButton" parent="Board/DessertPanel/DessertContainer" unique_id=153313915]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("11_xfl02")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/DessertPanel/DessertContainer/Banana Cue" unique_id=806247279]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -42.5
+offset_right = 75.0
+offset_bottom = 42.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Banana Cue" unique_id=559499820]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/DessertPanel/DessertContainer/Banana Cue/PriceBadge" unique_id=1838183679]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Banana Cue" unique_id=204721375]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/DessertPanel/DessertContainer/Banana Cue" unique_id=1608184418]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Banana Cue/LockOverlay" unique_id=445128900]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Banana Cue/LockOverlay" unique_id=1115498915]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -17.5
+offset_top = -47.0
+offset_right = 18.5
+offset_bottom = -27.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/DessertPanel/DessertContainer/Banana Cue/LockOverlay/ReqLevelBadge" unique_id=651803888]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 3.0
+offset_right = 45.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="Kamote Cue" type="TextureButton" parent="Board/DessertPanel/DessertContainer" unique_id=1406951572]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("12_13f26")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/DessertPanel/DessertContainer/Kamote Cue" unique_id=814655789]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -52.5
+offset_right = 75.0
+offset_bottom = 52.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Kamote Cue" unique_id=553243239]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/DessertPanel/DessertContainer/Kamote Cue/PriceBadge" unique_id=1085350631]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Kamote Cue" unique_id=1162379758]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/DessertPanel/DessertContainer/Kamote Cue" unique_id=1626683921]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Kamote Cue/LockOverlay" unique_id=192045292]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Kamote Cue/LockOverlay" unique_id=703429333]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -50.0
+offset_right = 18.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/DessertPanel/DessertContainer/Kamote Cue/LockOverlay/ReqLevelBadge" unique_id=838662920]
+layout_mode = 0
+offset_left = 4.5
+offset_top = 3.0
+offset_right = 44.5
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="Turon" type="TextureButton" parent="Board/DessertPanel/DessertContainer" unique_id=1777102531]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("13_kyidf")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/DessertPanel/DessertContainer/Turon" unique_id=1657109532]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -52.5
+offset_right = 75.0
+offset_bottom = 52.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Turon" unique_id=852754208]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/DessertPanel/DessertContainer/Turon/PriceBadge" unique_id=256228017]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Turon" unique_id=1326875558]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/DessertPanel/DessertContainer/Turon" unique_id=541045505]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Turon/LockOverlay" unique_id=748656211]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Turon/LockOverlay" unique_id=1785192747]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -50.0
+offset_right = 18.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/DessertPanel/DessertContainer/Turon/LockOverlay/ReqLevelBadge" unique_id=1701203880]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 3.0
+offset_right = 42.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="Puto Kutsinta" type="TextureButton" parent="Board/DessertPanel/DessertContainer" unique_id=1922016205]
+custom_minimum_size = Vector2(105, 105)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("14_ovmfd")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GlowBorder" type="NinePatchRect" parent="Board/DessertPanel/DessertContainer/Puto Kutsinta" unique_id=1673791203]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -42.5
+offset_right = 75.0
+offset_bottom = 42.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_p471o")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="PriceBadge" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Puto Kutsinta" unique_id=1585393240]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 12.0
+offset_right = 150.0
+offset_bottom = 44.0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="PriceLabel" type="Label" parent="Board/DessertPanel/DessertContainer/Puto Kutsinta/PriceBadge" unique_id=12620151]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 12
+text = "P10"
+
+[node name="CheckBadge" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Puto Kutsinta" unique_id=674496426]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 12.0
+offset_right = 161.0
+offset_bottom = 37.0
+texture = ExtResource("10_0ny1o")
+expand_mode = 1
+
+[node name="LockOverlay" type="Control" parent="Board/DessertPanel/DessertContainer/Puto Kutsinta" unique_id=1165926440]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LockIcon" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Puto Kutsinta/LockOverlay" unique_id=1043395928]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_j01l2")
+expand_mode = 1
+
+[node name="ReqLevelBadge" type="TextureRect" parent="Board/DessertPanel/DessertContainer/Puto Kutsinta/LockOverlay" unique_id=1842246653]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -50.0
+offset_right = 18.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("9_duxd3")
+expand_mode = 1
+
+[node name="ReqLevelLabel" type="Label" parent="Board/DessertPanel/DessertContainer/Puto Kutsinta/LockOverlay/ReqLevelBadge" unique_id=1439856846]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 4.0
+offset_right = 40.5
+offset_bottom = 27.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_cfxhy")
+theme_override_font_sizes/font_size = 7
+text = "LVL 2"
+
+[node name="StartButton" type="TextureButton" parent="Board" unique_id=1738482926]
+custom_minimum_size = Vector2(300, 120)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -150.0
+offset_top = -120.0
+offset_right = 150.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = ExtResource("15_yy4ak")
+texture_pressed = ExtResource("16_cla6h")
+texture_hover = ExtResource("17_eye7l")
+texture_focused = ExtResource("18_oj5up")
+ignore_texture_size = true
+stretch_mode = 0
+
+[connection signal="pressed" from="Board/StartButton" to="." method="_on_start_button_pressed"]

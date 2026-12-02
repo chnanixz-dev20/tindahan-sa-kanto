@@ -1,0 +1,341 @@
+[gd_scene format=3 uid="uid://jnixvnpriarp"]
+
+[ext_resource type="Script" uid="uid://bfnp5qfnvolj2" path="res://scripts/how_to_play.gd" id="1_crhno"]
+[ext_resource type="Texture2D" uid="uid://cqbnrrrojnew6" path="res://assets/howtoplay_board.png" id="1_m8x0n"]
+[ext_resource type="Texture2D" uid="uid://be6lkfp6d8byy" path="res://assets/HeadBanner.png" id="2_crhno"]
+[ext_resource type="Texture2D" uid="uid://du21b58qt54k0" path="res://assets/exit_mission.png" id="3_xqkvd"]
+[ext_resource type="Texture2D" uid="uid://bxy8hpdmsvgc7" path="res://assets/stepcard.png" id="4_dhu30"]
+[ext_resource type="FontFile" uid="uid://o64lgo3fe1pc" path="res://font/Silkscreen-Bold.ttf" id="4_swued"]
+[ext_resource type="Texture2D" uid="uid://6wg3moofqkpu" path="res://assets/FoodIcon.png" id="5_nxcge"]
+[ext_resource type="Texture2D" uid="uid://yvgsnorrlrsy" path="res://assets/del_pressed.png" id="5_rxf65"]
+[ext_resource type="Texture2D" uid="uid://db3tmp4xkhi3m" path="res://assets/del_hover.png" id="6_2woeq"]
+[ext_resource type="Texture2D" uid="uid://baseyv32wi04w" path="res://assets/equip_btn.png" id="6_esfgi"]
+[ext_resource type="Texture2D" uid="uid://cob300jbcw72" path="res://assets/HeadIcon.png" id="7_3cyrb"]
+[ext_resource type="Texture2D" uid="uid://baqw5ctcgp12b" path="res://assets/DrinkIcon.png" id="7_e3seu"]
+[ext_resource type="Texture2D" uid="uid://07smmmswpqqj" path="res://assets/off_btn.png" id="7_t2x12"]
+[ext_resource type="Texture2D" uid="uid://5veicaislcet" path="res://assets/DreamFoodIcon.png" id="8_e3seu"]
+[ext_resource type="Texture2D" uid="uid://cr2pi1ufdfexb" path="res://assets/PointIcon.png" id="9_8o3bc"]
+[ext_resource type="Texture2D" uid="uid://dwecocy2n3ess" path="res://assets/CalculatorIcon.png" id="10_rxf65"]
+[ext_resource type="Texture2D" uid="uid://dqfi3nt57emlk" path="res://assets/peso_iconn.png" id="11_2woeq"]
+[ext_resource type="FontFile" uid="uid://cflke158fsm0y" path="res://font/Silkscreen-Regular.ttf" id="11_bhlba"]
+[ext_resource type="Texture2D" uid="uid://cbtoirv2ytlcb" path="res://assets/StallIcon.png" id="12_swued"]
+[ext_resource type="Texture2D" uid="uid://bi7i2klq3r6u" path="res://assets/star2_icon.png" id="13_bhlba"]
+
+[node name="HowToPlay" type="Control" unique_id=1953705085]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_crhno")
+
+[node name="DimBackground" type="ColorRect" parent="." unique_id=753493646]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.627451)
+
+[node name="Board" type="TextureRect" parent="DimBackground" unique_id=1610525017]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -550.0
+offset_top = -400.0
+offset_right = 550.0
+offset_bottom = 400.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_m8x0n")
+expand_mode = 1
+
+[node name="HeaderBanner" type="TextureRect" parent="DimBackground/Board" unique_id=1198918878]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -400.0
+offset_top = -11.0
+offset_right = 400.0
+offset_bottom = 109.0
+grow_horizontal = 2
+texture = ExtResource("2_crhno")
+expand_mode = 1
+
+[node name="TitleLabel" type="Label" parent="DimBackground/Board/HeaderBanner" unique_id=1112128838]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -326.0
+offset_top = 7.0
+offset_right = 339.0
+offset_bottom = 117.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("4_swued")
+theme_override_font_sizes/font_size = 75
+text = "HOW TO PLAY"
+
+[node name="Close_btn" type="TextureButton" parent="DimBackground/Board" unique_id=1482470874]
+layout_mode = 0
+offset_left = 972.0
+offset_top = -1.0
+offset_right = 1092.0
+offset_bottom = 119.0
+texture_normal = ExtResource("3_xqkvd")
+texture_pressed = ExtResource("5_rxf65")
+texture_hover = ExtResource("6_2woeq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="StepsGrid" type="GridContainer" parent="DimBackground/Board" unique_id=464677219]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -453.0
+offset_top = -278.0
+offset_right = 453.0
+offset_bottom = 238.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 16
+columns = 2
+
+[node name="Step1Card" type="TextureRect" parent="DimBackground/Board/StepsGrid" unique_id=957115694]
+custom_minimum_size = Vector2(445, 250)
+layout_mode = 2
+texture = ExtResource("4_dhu30")
+expand_mode = 1
+
+[node name="StepIcon" type="TextureRect" parent="DimBackground/Board/StepsGrid/Step1Card" unique_id=1008700539]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 72.0
+offset_right = 146.0
+offset_bottom = 192.0
+texture = ExtResource("5_nxcge")
+expand_mode = 1
+
+[node name="DrinkIcon" type="TextureRect" parent="DimBackground/Board/StepsGrid/Step1Card/StepIcon" unique_id=1573662365]
+layout_mode = 0
+offset_left = 105.0
+offset_top = 30.0
+offset_right = 165.0
+offset_bottom = 123.0
+texture = ExtResource("7_e3seu")
+expand_mode = 1
+
+[node name="StepTitle" type="Label" parent="DimBackground/Board/StepsGrid/Step1Card" unique_id=1614721259]
+layout_mode = 0
+offset_left = 179.0
+offset_top = 49.0
+offset_right = 513.0
+offset_bottom = 104.0
+theme_override_fonts/font = ExtResource("4_swued")
+theme_override_font_sizes/font_size = 18
+text = "Stock Your Stall"
+
+[node name="StepDesc" type="Label" parent="DimBackground/Board/StepsGrid/Step1Card" unique_id=584149964]
+layout_mode = 0
+offset_left = 197.0
+offset_top = 95.0
+offset_right = 411.0
+offset_bottom = 185.0
+theme_override_fonts/font = ExtResource("11_bhlba")
+theme_override_font_sizes/font_size = 20
+text = "blablablabl
+ablabla
+blablabla"
+
+[node name="Step1Card2" type="TextureRect" parent="DimBackground/Board/StepsGrid" unique_id=775442426]
+custom_minimum_size = Vector2(445, 250)
+layout_mode = 2
+texture = ExtResource("4_dhu30")
+expand_mode = 1
+
+[node name="StepIcon" type="TextureRect" parent="DimBackground/Board/StepsGrid/Step1Card2" unique_id=772451277]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 95.0
+offset_right = 135.0
+offset_bottom = 195.0
+texture = ExtResource("7_3cyrb")
+expand_mode = 1
+
+[node name="DreamFoodIcon" type="TextureRect" parent="DimBackground/Board/StepsGrid/Step1Card2/StepIcon" unique_id=478926634]
+layout_mode = 0
+offset_left = 74.0
+offset_top = -14.0
+offset_right = 114.0
+offset_bottom = 26.0
+texture = ExtResource("8_e3seu")
+expand_mode = 1
+
+[node name="PointIcon" type="TextureRect" parent="DimBackground/Board/StepsGrid/Step1Card2/StepIcon" unique_id=1980395698]
+layout_mode = 0
+offset_left = 65.0
+offset_top = 73.0
+offset_right = 105.0
+offset_bottom = 113.0
+texture = ExtResource("9_8o3bc")
+expand_mode = 1
+
+[node name="StepTitle" type="Label" parent="DimBackground/Board/StepsGrid/Step1Card2" unique_id=1493439281]
+layout_mode = 0
+offset_left = 179.0
+offset_top = 49.0
+offset_right = 513.0
+offset_bottom = 104.0
+theme_override_fonts/font = ExtResource("4_swued")
+theme_override_font_sizes/font_size = 18
+text = "Stock Your Stall"
+
+[node name="StepDesc" type="Label" parent="DimBackground/Board/StepsGrid/Step1Card2" unique_id=1554097197]
+layout_mode = 0
+offset_left = 197.0
+offset_top = 95.0
+offset_right = 411.0
+offset_bottom = 185.0
+theme_override_fonts/font = ExtResource("11_bhlba")
+theme_override_font_sizes/font_size = 20
+text = "blablablabl
+ablabla
+blablabla"
+
+[node name="Step1Card3" type="TextureRect" parent="DimBackground/Board/StepsGrid" unique_id=744372686]
+custom_minimum_size = Vector2(445, 250)
+layout_mode = 2
+texture = ExtResource("4_dhu30")
+expand_mode = 1
+
+[node name="StepIcon" type="TextureRect" parent="DimBackground/Board/StepsGrid/Step1Card3" unique_id=1330663209]
+layout_mode = 0
+offset_left = 43.0
+offset_top = 68.0
+offset_right = 153.0
+offset_bottom = 198.0
+texture = ExtResource("10_rxf65")
+expand_mode = 1
+
+[node name="CoinIcon" type="TextureRect" parent="DimBackground/Board/StepsGrid/Step1Card3/StepIcon" unique_id=113520705]
+layout_mode = 0
+offset_left = 79.0
+offset_top = 78.0
+offset_right = 119.0
+offset_bottom = 118.0
+texture = ExtResource("11_2woeq")
+expand_mode = 1
+
+[node name="StepTitle" type="Label" parent="DimBackground/Board/StepsGrid/Step1Card3" unique_id=395809345]
+layout_mode = 0
+offset_left = 179.0
+offset_top = 49.0
+offset_right = 513.0
+offset_bottom = 104.0
+theme_override_fonts/font = ExtResource("4_swued")
+theme_override_font_sizes/font_size = 18
+text = "Stock Your Stall"
+
+[node name="StepDesc" type="Label" parent="DimBackground/Board/StepsGrid/Step1Card3" unique_id=1164776871]
+layout_mode = 0
+offset_left = 197.0
+offset_top = 95.0
+offset_right = 411.0
+offset_bottom = 185.0
+theme_override_fonts/font = ExtResource("11_bhlba")
+theme_override_font_sizes/font_size = 20
+text = "blablablabl
+ablabla
+blablabla"
+
+[node name="Step1Card4" type="TextureRect" parent="DimBackground/Board/StepsGrid" unique_id=893220598]
+custom_minimum_size = Vector2(445, 250)
+layout_mode = 2
+texture = ExtResource("4_dhu30")
+expand_mode = 1
+
+[node name="StepIcon" type="TextureRect" parent="DimBackground/Board/StepsGrid/Step1Card4" unique_id=426195733]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 91.0
+offset_right = 160.0
+offset_bottom = 201.0
+texture = ExtResource("12_swued")
+expand_mode = 1
+
+[node name="StarIcon" type="TextureRect" parent="DimBackground/Board/StepsGrid/Step1Card4/StepIcon" unique_id=1942752527]
+layout_mode = 0
+offset_left = 33.0
+offset_top = -35.0
+offset_right = 73.0
+offset_bottom = 5.0
+texture = ExtResource("13_bhlba")
+expand_mode = 1
+
+[node name="StepTitle" type="Label" parent="DimBackground/Board/StepsGrid/Step1Card4" unique_id=914190038]
+layout_mode = 0
+offset_left = 179.0
+offset_top = 49.0
+offset_right = 513.0
+offset_bottom = 104.0
+theme_override_fonts/font = ExtResource("4_swued")
+theme_override_font_sizes/font_size = 18
+text = "Stock Your Stall"
+
+[node name="StepDesc" type="Label" parent="DimBackground/Board/StepsGrid/Step1Card4" unique_id=175658688]
+layout_mode = 0
+offset_left = 197.0
+offset_top = 95.0
+offset_right = 411.0
+offset_bottom = 185.0
+theme_override_fonts/font = ExtResource("11_bhlba")
+theme_override_font_sizes/font_size = 20
+text = "blablablabl
+ablabla
+blablabla"
+
+[node name="GotIt_btn" type="TextureButton" parent="DimBackground/Board" unique_id=1257780771]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -125.0
+offset_top = -164.0
+offset_right = 125.0
+offset_bottom = -74.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = ExtResource("6_esfgi")
+texture_pressed = ExtResource("7_t2x12")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GotItLabel" type="Label" parent="DimBackground/Board/GotIt_btn" unique_id=1569430351]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -91.0
+offset_top = -75.0
+offset_right = 90.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("4_swued")
+theme_override_font_sizes/font_size = 38
+text = "GOT IT!"

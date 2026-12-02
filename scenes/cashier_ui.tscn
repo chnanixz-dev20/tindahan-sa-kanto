@@ -1,0 +1,301 @@
+[gd_scene format=3 uid="uid://dn420t43ycwg7"]
+
+[ext_resource type="Texture2D" uid="uid://dyf7p0c2jwinq" path="res://assets/board_order.png" id="1_n4u5n"]
+[ext_resource type="Script" uid="uid://bybywdrbfaybv" path="res://scripts/cashier_ui.gd" id="1_utto1"]
+[ext_resource type="Texture2D" uid="uid://buxbucsjre5qo" path="res://assets/CalculatorCard.png" id="2_6dtny"]
+[ext_resource type="Texture2D" uid="uid://cpvaxs0sa7wry" path="res://assets/default_key1.png" id="3_jw2rv"]
+[ext_resource type="FontFile" uid="uid://cflke158fsm0y" path="res://font/Silkscreen-Regular.ttf" id="3_prdqu"]
+[ext_resource type="FontFile" uid="uid://cytxshogrxvog" path="res://font/Fredoka-SemiBold.ttf" id="3_quufi"]
+[ext_resource type="Texture2D" uid="uid://l2ju5m2q8lix" path="res://assets/default_key0.png" id="4_nfmav"]
+[ext_resource type="Texture2D" uid="uid://c88qeyfjwmiu2" path="res://assets/default_key2.png" id="5_fysnx"]
+[ext_resource type="Texture2D" uid="uid://4h1ci55nsbqv" path="res://assets/default_key3.png" id="6_544ui"]
+[ext_resource type="Texture2D" uid="uid://cphwjdvhpwuem" path="res://assets/default_key4.png" id="7_tn5wf"]
+[ext_resource type="Texture2D" uid="uid://xf4wcnh4qqab" path="res://assets/default_key5.png" id="8_utto1"]
+[ext_resource type="Texture2D" uid="uid://dqfk64eimxx7o" path="res://assets/default_key6.png" id="9_prdqu"]
+[ext_resource type="Texture2D" uid="uid://bnkxeqgu6p1wj" path="res://assets/default_key7.png" id="10_quufi"]
+[ext_resource type="Texture2D" uid="uid://gll324a2yeh5" path="res://assets/default_key8.png" id="11_gn55k"]
+[ext_resource type="Texture2D" uid="uid://day2la5wo76xs" path="res://assets/default_key9.png" id="12_orkhc"]
+[ext_resource type="Texture2D" uid="uid://4aqj3nftogkr" path="res://assets/default_addition.png" id="13_p5m02"]
+[ext_resource type="Texture2D" uid="uid://dsuyj7vr31ue6" path="res://assets/default_subtraction.png" id="14_q10js"]
+[ext_resource type="Texture2D" uid="uid://bsnvjfqwa1njs" path="res://assets/default_multiplication.png" id="15_3rwe7"]
+[ext_resource type="Texture2D" uid="uid://berrp054tblb" path="res://assets/default_division.png" id="16_g8kjk"]
+[ext_resource type="Texture2D" uid="uid://rhyyv8c0ykm1" path="res://assets/default_delete.png" id="17_jw2rv"]
+[ext_resource type="Texture2D" uid="uid://iwc7os8218yh" path="res://assets/default_equal.png" id="18_nfmav"]
+[ext_resource type="Texture2D" uid="uid://dumbj5kpcer3g" path="res://assets/payment_board.png" id="19_tn5wf"]
+[ext_resource type="Texture2D" uid="uid://duumi5btujsex" path="res://assets/sukli_card.png" id="20_utto1"]
+[ext_resource type="Texture2D" uid="uid://b1tds14yr7jnb" path="res://assets/back_icon.png" id="21_prdqu"]
+[ext_resource type="Texture2D" uid="uid://dwnl2jkyt2qnp" path="res://assets/claim_normal_btn.png" id="22_quufi"]
+
+[node name="CashierUI" type="Control" unique_id=938923992]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_utto1")
+
+[node name="OrderCard" type="TextureRect" parent="." unique_id=428213791]
+layout_mode = 0
+offset_left = 292.0
+offset_top = 153.0
+offset_right = 792.0
+offset_bottom = 503.0
+texture = ExtResource("1_n4u5n")
+expand_mode = 1
+
+[node name="OrderDescriptionLabel" type="Label" parent="OrderCard" unique_id=285149328]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 118.0
+offset_right = 413.0
+offset_bottom = 163.0
+theme_override_colors/font_color = Color(0.54509807, 0.14901961, 0.11372549, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_quufi")
+theme_override_font_sizes/font_size = 33
+text = "ORDER DESCRIPTION"
+
+[node name="CalculatorCard" type="TextureRect" parent="." unique_id=2079713899]
+layout_mode = 0
+offset_left = 841.0
+offset_top = 156.0
+offset_right = 1293.0
+offset_bottom = 689.0
+texture = ExtResource("2_6dtny")
+
+[node name="ScreenLabel" type="Label" parent="CalculatorCard" unique_id=772725481]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 63.0
+offset_right = 141.0
+offset_bottom = 108.0
+theme_override_fonts/font = ExtResource("3_prdqu")
+theme_override_font_sizes/font_size = 32
+text = "0000"
+
+[node name="Control" type="Control" parent="CalculatorCard" unique_id=1184580996]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="btn0" type="TextureButton" parent="CalculatorCard/Control" unique_id=574487405]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 385.0
+offset_right = 152.0
+offset_bottom = 471.0
+texture_normal = ExtResource("4_nfmav")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="btn1" type="TextureButton" parent="CalculatorCard/Control" unique_id=793525843]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 306.0
+offset_right = 137.0
+offset_bottom = 392.0
+texture_normal = ExtResource("3_jw2rv")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="btn2" type="TextureButton" parent="CalculatorCard/Control" unique_id=907067122]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 306.0
+offset_right = 223.0
+offset_bottom = 392.0
+texture_normal = ExtResource("5_fysnx")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="btn3" type="TextureButton" parent="CalculatorCard/Control" unique_id=2004161395]
+layout_mode = 0
+offset_left = 222.0
+offset_top = 306.0
+offset_right = 309.0
+offset_bottom = 392.0
+texture_normal = ExtResource("6_544ui")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="btn4" type="TextureButton" parent="CalculatorCard/Control" unique_id=179138226]
+layout_mode = 0
+offset_left = 51.0
+offset_top = 226.0
+offset_right = 138.0
+offset_bottom = 312.0
+texture_normal = ExtResource("7_tn5wf")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="btn5" type="TextureButton" parent="CalculatorCard/Control" unique_id=1174496246]
+layout_mode = 0
+offset_left = 135.0
+offset_top = 226.0
+offset_right = 222.0
+offset_bottom = 312.0
+texture_normal = ExtResource("8_utto1")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="btn6" type="TextureButton" parent="CalculatorCard/Control" unique_id=1322908231]
+layout_mode = 0
+offset_left = 219.0
+offset_top = 226.0
+offset_right = 306.0
+offset_bottom = 312.0
+texture_normal = ExtResource("9_prdqu")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="btn7" type="TextureButton" parent="CalculatorCard/Control" unique_id=262409333]
+layout_mode = 0
+offset_left = 52.0
+offset_top = 145.0
+offset_right = 139.0
+offset_bottom = 231.0
+texture_normal = ExtResource("10_quufi")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="btn8" type="TextureButton" parent="CalculatorCard/Control" unique_id=1262310834]
+layout_mode = 0
+offset_left = 133.0
+offset_top = 145.0
+offset_right = 220.0
+offset_bottom = 231.0
+texture_normal = ExtResource("11_gn55k")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="btn9" type="TextureButton" parent="CalculatorCard/Control" unique_id=50013184]
+layout_mode = 0
+offset_left = 216.0
+offset_top = 145.0
+offset_right = 303.0
+offset_bottom = 231.0
+texture_normal = ExtResource("12_orkhc")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="addition_btn" type="TextureButton" parent="CalculatorCard/Control" unique_id=930811960]
+layout_mode = 0
+offset_left = 302.0
+offset_top = 145.0
+offset_right = 389.0
+offset_bottom = 231.0
+texture_normal = ExtResource("13_p5m02")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="subtraction_btn" type="TextureButton" parent="CalculatorCard/Control" unique_id=2051898281]
+layout_mode = 0
+offset_left = 302.0
+offset_top = 226.0
+offset_right = 389.0
+offset_bottom = 312.0
+texture_normal = ExtResource("14_q10js")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="multiplication_btn" type="TextureButton" parent="CalculatorCard/Control" unique_id=1412854963]
+layout_mode = 0
+offset_left = 306.0
+offset_top = 306.0
+offset_right = 393.0
+offset_bottom = 392.0
+texture_normal = ExtResource("15_3rwe7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="division_btn" type="TextureButton" parent="CalculatorCard/Control" unique_id=192497436]
+layout_mode = 0
+offset_left = 307.0
+offset_top = 385.0
+offset_right = 394.0
+offset_bottom = 471.0
+texture_normal = ExtResource("16_g8kjk")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="delete_btn" type="TextureButton" parent="CalculatorCard/Control" unique_id=858547539]
+layout_mode = 0
+offset_left = 149.0
+offset_top = 385.0
+offset_right = 229.0
+offset_bottom = 471.0
+texture_normal = ExtResource("17_jw2rv")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="equal_btn" type="TextureButton" parent="CalculatorCard/Control" unique_id=215170452]
+layout_mode = 0
+offset_left = 227.0
+offset_top = 385.0
+offset_right = 310.0
+offset_bottom = 471.0
+texture_normal = ExtResource("18_nfmav")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="PaymentCard" type="TextureRect" parent="." unique_id=1835170661]
+layout_mode = 0
+offset_left = 994.0
+offset_top = 709.0
+offset_right = 1468.0
+offset_bottom = 924.0
+texture = ExtResource("19_tn5wf")
+expand_mode = 1
+
+[node name="PaymentLabel" type="Label" parent="PaymentCard" unique_id=1944792675]
+layout_mode = 0
+offset_left = 47.0
+offset_top = 104.0
+offset_right = 319.0
+offset_bottom = 159.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_prdqu")
+theme_override_font_sizes/font_size = 40
+text = "total payment"
+
+[node name="SukliCard" type="TextureRect" parent="." unique_id=819644280]
+layout_mode = 0
+offset_left = 390.0
+offset_top = 522.0
+offset_right = 815.0
+offset_bottom = 750.0
+texture = ExtResource("20_utto1")
+expand_mode = 1
+
+[node name="SukliInput" type="LineEdit" parent="SukliCard" unique_id=1107895534]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 94.0
+offset_right = 379.0
+offset_bottom = 157.0
+theme_override_fonts/font = ExtResource("3_prdqu")
+theme_override_font_sizes/font_size = 40
+text = "0000"
+
+[node name="Confirmbtn" type="TextureButton" parent="SukliCard" unique_id=884796829]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 208.0
+offset_right = 316.0
+offset_bottom = 318.0
+texture_normal = ExtResource("21_prdqu")
+texture_pressed = ExtResource("22_quufi")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="ConfirmLabel" type="Label" parent="SukliCard/Confirmbtn" unique_id=601107161]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 30.0
+offset_right = 176.0
+offset_bottom = 83.0
+theme_override_font_sizes/font_size = 32
+text = "Confirm"

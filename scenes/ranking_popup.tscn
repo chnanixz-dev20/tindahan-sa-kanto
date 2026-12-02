@@ -1,0 +1,529 @@
+[gd_scene format=3 uid="uid://bbdxcyxcoas3k"]
+
+[ext_resource type="Texture2D" uid="uid://d1p2wfs4387iq" path="res://assets/board_skin.png" id="1_misi6"]
+[ext_resource type="Script" uid="uid://dbuc4i213rme8" path="res://scripts/ranking.gd" id="1_s5l3f"]
+[ext_resource type="Texture2D" uid="uid://be6lkfp6d8byy" path="res://assets/HeadBanner.png" id="2_7gler"]
+[ext_resource type="Texture2D" uid="uid://du21b58qt54k0" path="res://assets/exit_mission.png" id="3_1wx2m"]
+[ext_resource type="Texture2D" uid="uid://blqslryhlky77" path="res://assets/CurrentRankCard.png" id="4_6vkfq"]
+[ext_resource type="FontFile" uid="uid://o64lgo3fe1pc" path="res://font/Silkscreen-Bold.ttf" id="4_ch25t"]
+[ext_resource type="Texture2D" uid="uid://bil72j587foui" path="res://assets/sprinkle.png" id="5_6vkfq"]
+[ext_resource type="Texture2D" uid="uid://yvgsnorrlrsy" path="res://assets/del_pressed.png" id="5_ppsin"]
+[ext_resource type="Texture2D" uid="uid://db3tmp4xkhi3m" path="res://assets/del_hover.png" id="6_xexgp"]
+[ext_resource type="Texture2D" uid="uid://bayrgaqdm5rwo" path="res://assets/CurrentMedal.png" id="6_xyol8"]
+[ext_resource type="Texture2D" uid="uid://dqfi3nt57emlk" path="res://assets/peso_iconn.png" id="7_ydboo"]
+[ext_resource type="Texture2D" uid="uid://c7y87m8l15ptt" path="res://assets/progress_bar.png" id="8_s5l3f"]
+[ext_resource type="Texture2D" uid="uid://j2s2yc2nxm8k" path="res://assets/progress_active_bar.png" id="9_3umyn"]
+[ext_resource type="Texture2D" uid="uid://dm1bnuhm78can" path="res://assets/tier_green.png" id="10_ppsin"]
+[ext_resource type="FontFile" uid="uid://cflke158fsm0y" path="res://font/Silkscreen-Regular.ttf" id="11_i6txi"]
+[ext_resource type="Texture2D" uid="uid://dipvvpaa6uvim" path="res://assets/bronze_rank.png" id="11_xexgp"]
+[ext_resource type="Texture2D" uid="uid://dvvv1m8cd2q5o" path="res://assets/claim_focus_btn.png" id="12_ch25t"]
+[ext_resource type="Texture2D" uid="uid://bvlpgj1gxu46c" path="res://assets/silver_rank.png" id="13_i6txi"]
+[ext_resource type="Texture2D" uid="uid://b4wbkpfdtmkq2" path="res://assets/gold_rank.png" id="14_y20ie"]
+[ext_resource type="Texture2D" uid="uid://mo7mbe6akrl8" path="res://assets/SemiChamp_rank.png" id="15_lngac"]
+[ext_resource type="Texture2D" uid="uid://bwjvtil18xrbo" path="res://assets/champion_rank.png" id="16_sk4wk"]
+
+[node name="RankingPopup" type="Control" unique_id=381017058]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s5l3f")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2092596978]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.627451)
+
+[node name="Board" type="TextureRect" parent="ColorRect" unique_id=1851475997]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -460.0
+offset_right = 500.0
+offset_bottom = 420.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_misi6")
+expand_mode = 1
+
+[node name="HeadBanner" type="TextureRect" parent="ColorRect/Board" unique_id=916427150]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -349.0
+offset_top = -7.0
+offset_right = 349.0
+offset_bottom = 108.0
+grow_horizontal = 2
+texture = ExtResource("2_7gler")
+expand_mode = 1
+
+[node name="BannerLabel" type="Label" parent="ColorRect/Board/HeadBanner" unique_id=1031549273]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -275.0
+offset_top = 13.0
+offset_right = 275.0
+offset_bottom = 96.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("4_ch25t")
+theme_override_font_sizes/font_size = 50
+text = "TINDERO RANKING"
+
+[node name="Close_btn" type="TextureButton" parent="ColorRect/Board" unique_id=1077609946]
+layout_mode = 0
+offset_left = 881.0
+offset_top = 3.0
+offset_right = 991.0
+offset_bottom = 113.0
+texture_normal = ExtResource("3_1wx2m")
+texture_pressed = ExtResource("5_ppsin")
+texture_hover = ExtResource("6_xexgp")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="CurrentRankCard" type="TextureRect" parent="ColorRect/Board" unique_id=1686963847]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -441.0
+offset_top = -324.5
+offset_right = 441.0
+offset_bottom = -84.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_6vkfq")
+expand_mode = 1
+
+[node name="Sprinkle2" type="TextureRect" parent="ColorRect/Board/CurrentRankCard" unique_id=633602009]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 34.5
+offset_right = 170.0
+offset_bottom = 176.5
+texture = ExtResource("5_6vkfq")
+
+[node name="Sprinkle" type="TextureRect" parent="ColorRect/Board/CurrentRankCard" unique_id=1700851681]
+layout_mode = 0
+offset_left = 149.0
+offset_top = 34.5
+offset_right = 262.0
+offset_bottom = 176.5
+texture = ExtResource("5_6vkfq")
+
+[node name="CurrentMedal" type="TextureRect" parent="ColorRect/Board/CurrentRankCard" unique_id=415851158]
+layout_mode = 0
+offset_left = 87.0
+offset_top = 43.5
+offset_right = 237.0
+offset_bottom = 193.5
+texture = ExtResource("6_xyol8")
+expand_mode = 1
+
+[node name="CurrentRankTitle" type="Label" parent="ColorRect/Board/CurrentRankCard" unique_id=2059644485]
+layout_mode = 0
+offset_left = 309.0
+offset_top = 23.5
+offset_right = 724.0
+offset_bottom = 92.5
+theme_override_fonts/font = ExtResource("4_ch25t")
+theme_override_font_sizes/font_size = 40
+text = "SUKI NG KANTO"
+
+[node name="TotalEarnedLabel" type="Label" parent="ColorRect/Board/CurrentRankCard" unique_id=1963753574]
+layout_mode = 0
+offset_left = 346.0
+offset_top = 80.5
+offset_right = 691.0
+offset_bottom = 136.5
+theme_override_fonts/font = ExtResource("11_i6txi")
+theme_override_font_sizes/font_size = 39
+text = "Total Earned: ₱00"
+
+[node name="PesoIcon" type="TextureRect" parent="ColorRect/Board/CurrentRankCard/TotalEarnedLabel" unique_id=1752670980]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 0.35700002
+offset_left = -48.0
+offset_top = 9.0
+offset_right = -8.0
+offset_bottom = 29.008
+texture = ExtResource("7_ydboo")
+expand_mode = 1
+
+[node name="RankProgressBar" type="TextureProgressBar" parent="ColorRect/Board/CurrentRankCard" unique_id=1917066467]
+layout_mode = 0
+offset_left = 302.0
+offset_top = 135.5
+offset_right = 836.0
+offset_bottom = 181.5
+nine_patch_stretch = true
+texture_under = ExtResource("8_s5l3f")
+texture_progress = ExtResource("9_3umyn")
+
+[node name="NextRankLabel" type="Label" parent="ColorRect/Board/CurrentRankCard" unique_id=1769967312]
+layout_mode = 0
+offset_left = 308.0
+offset_top = 190.5
+offset_right = 909.0
+offset_bottom = 245.5
+theme_override_fonts/font = ExtResource("4_ch25t")
+theme_override_font_sizes/font_size = 18
+text = "650/1,500 to Batikang Kusinero"
+
+[node name="TierList" type="VBoxContainer" parent="ColorRect/Board" unique_id=1762488745]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -441.0
+offset_top = -76.0
+offset_right = 441.0
+offset_bottom = 356.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 8
+
+[node name="Tier1" type="TextureRect" parent="ColorRect/Board/TierList" unique_id=1238096998]
+custom_minimum_size = Vector2(882, 80)
+layout_mode = 2
+texture = ExtResource("10_ppsin")
+expand_mode = 1
+
+[node name="MedalIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier1" unique_id=8683607]
+layout_mode = 0
+offset_left = 58.0
+offset_top = -2.0
+offset_right = 138.0
+offset_bottom = 78.0
+texture = ExtResource("11_xexgp")
+expand_mode = 1
+
+[node name="NameLabel" type="Label" parent="ColorRect/Board/TierList/Tier1" unique_id=1033596525]
+layout_mode = 0
+offset_left = 202.0
+offset_top = 18.0
+offset_right = 484.0
+offset_bottom = 63.0
+theme_override_fonts/font = ExtResource("11_i6txi")
+theme_override_font_sizes/font_size = 29
+text = "Baguhang Tindero"
+
+[node name="PesoIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier1" unique_id=1420589421]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 0.35700002
+offset_left = 573.0
+offset_top = 15.0
+offset_right = 613.0
+offset_bottom = 35.008
+texture = ExtResource("7_ydboo")
+expand_mode = 1
+
+[node name="ReqLabel" type="Label" parent="ColorRect/Board/TierList/Tier1" unique_id=1264390647]
+layout_mode = 0
+offset_left = 632.0
+offset_top = 23.0
+offset_right = 697.0
+offset_bottom = 74.0
+theme_override_fonts/font = ExtResource("4_ch25t")
+theme_override_font_sizes/font_size = 20
+text = "₱00"
+
+[node name="StatusIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier1" unique_id=1023625343]
+layout_mode = 0
+offset_left = 719.0
+offset_top = 18.0
+offset_right = 846.0
+offset_bottom = 65.0
+texture = ExtResource("12_ch25t")
+expand_mode = 1
+
+[node name="StatusLabel" type="Label" parent="ColorRect/Board/TierList/Tier1/StatusIcon" unique_id=198211968]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 7.0
+offset_right = 115.0
+offset_bottom = 38.0
+theme_override_fonts/font = ExtResource("11_i6txi")
+theme_override_font_sizes/font_size = 22
+text = "CURRENT"
+horizontal_alignment = 1
+
+[node name="Tier2" type="TextureRect" parent="ColorRect/Board/TierList" unique_id=1773784891]
+custom_minimum_size = Vector2(882, 80)
+layout_mode = 2
+texture = ExtResource("10_ppsin")
+expand_mode = 1
+
+[node name="MedalIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier2" unique_id=1433873597]
+layout_mode = 0
+offset_left = 58.0
+offset_top = -2.0
+offset_right = 138.0
+offset_bottom = 78.0
+texture = ExtResource("13_i6txi")
+expand_mode = 1
+
+[node name="NameLabel" type="Label" parent="ColorRect/Board/TierList/Tier2" unique_id=1806307000]
+layout_mode = 0
+offset_left = 202.0
+offset_top = 18.0
+offset_right = 484.0
+offset_bottom = 63.0
+theme_override_fonts/font = ExtResource("11_i6txi")
+theme_override_font_sizes/font_size = 30
+text = "Suki Sa Kanto"
+
+[node name="PesoIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier2" unique_id=102650518]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 0.35700002
+offset_left = 573.0
+offset_top = 15.0
+offset_right = 613.0
+offset_bottom = 35.008
+texture = ExtResource("7_ydboo")
+expand_mode = 1
+
+[node name="ReqLabel" type="Label" parent="ColorRect/Board/TierList/Tier2" unique_id=2024688736]
+layout_mode = 0
+offset_left = 632.0
+offset_top = 23.0
+offset_right = 697.0
+offset_bottom = 74.0
+theme_override_fonts/font = ExtResource("4_ch25t")
+theme_override_font_sizes/font_size = 20
+text = "₱00"
+
+[node name="StatusIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier2" unique_id=1559039869]
+layout_mode = 0
+offset_left = 719.0
+offset_top = 18.0
+offset_right = 846.0
+offset_bottom = 65.0
+texture = ExtResource("12_ch25t")
+expand_mode = 1
+
+[node name="StatusLabel" type="Label" parent="ColorRect/Board/TierList/Tier2/StatusIcon" unique_id=716636478]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 7.0
+offset_right = 115.0
+offset_bottom = 38.0
+theme_override_fonts/font = ExtResource("11_i6txi")
+theme_override_font_sizes/font_size = 22
+text = "CURRENT"
+
+[node name="Tier3" type="TextureRect" parent="ColorRect/Board/TierList" unique_id=516476256]
+custom_minimum_size = Vector2(882, 80)
+layout_mode = 2
+texture = ExtResource("10_ppsin")
+expand_mode = 1
+
+[node name="MedalIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier3" unique_id=1570125048]
+layout_mode = 0
+offset_left = 58.0
+offset_top = -2.0
+offset_right = 138.0
+offset_bottom = 78.0
+texture = ExtResource("14_y20ie")
+expand_mode = 1
+
+[node name="NameLabel" type="Label" parent="ColorRect/Board/TierList/Tier3" unique_id=1050289271]
+layout_mode = 0
+offset_left = 202.0
+offset_top = 18.0
+offset_right = 484.0
+offset_bottom = 63.0
+theme_override_fonts/font = ExtResource("11_i6txi")
+theme_override_font_sizes/font_size = 28
+text = "Batikang Kusinero"
+
+[node name="PesoIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier3" unique_id=1803934284]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 0.35700002
+offset_left = 573.0
+offset_top = 15.0
+offset_right = 613.0
+offset_bottom = 35.008
+texture = ExtResource("7_ydboo")
+expand_mode = 1
+
+[node name="ReqLabel" type="Label" parent="ColorRect/Board/TierList/Tier3" unique_id=897967386]
+layout_mode = 0
+offset_left = 632.0
+offset_top = 23.0
+offset_right = 697.0
+offset_bottom = 74.0
+theme_override_fonts/font = ExtResource("4_ch25t")
+theme_override_font_sizes/font_size = 20
+text = "₱00"
+
+[node name="StatusIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier3" unique_id=1293816709]
+layout_mode = 0
+offset_left = 719.0
+offset_top = 18.0
+offset_right = 846.0
+offset_bottom = 65.0
+texture = ExtResource("12_ch25t")
+expand_mode = 1
+
+[node name="StatusLabel" type="Label" parent="ColorRect/Board/TierList/Tier3/StatusIcon" unique_id=2105412870]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 7.0
+offset_right = 115.0
+offset_bottom = 38.0
+theme_override_fonts/font = ExtResource("11_i6txi")
+theme_override_font_sizes/font_size = 22
+text = "CURRENT"
+
+[node name="Tier4" type="TextureRect" parent="ColorRect/Board/TierList" unique_id=455467308]
+custom_minimum_size = Vector2(882, 80)
+layout_mode = 2
+texture = ExtResource("10_ppsin")
+expand_mode = 1
+
+[node name="MedalIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier4" unique_id=558881428]
+layout_mode = 0
+offset_left = 58.0
+offset_top = -2.0
+offset_right = 138.0
+offset_bottom = 78.0
+texture = ExtResource("15_lngac")
+expand_mode = 1
+
+[node name="NameLabel" type="Label" parent="ColorRect/Board/TierList/Tier4" unique_id=1114649355]
+layout_mode = 0
+offset_left = 202.0
+offset_top = 18.0
+offset_right = 484.0
+offset_bottom = 63.0
+theme_override_fonts/font = ExtResource("11_i6txi")
+theme_override_font_sizes/font_size = 27
+text = "Hari ng Tusok-Tusok"
+
+[node name="PesoIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier4" unique_id=462848722]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 0.35700002
+offset_left = 573.0
+offset_top = 15.0
+offset_right = 613.0
+offset_bottom = 35.008
+texture = ExtResource("7_ydboo")
+expand_mode = 1
+
+[node name="ReqLabel" type="Label" parent="ColorRect/Board/TierList/Tier4" unique_id=607207940]
+layout_mode = 0
+offset_left = 632.0
+offset_top = 23.0
+offset_right = 697.0
+offset_bottom = 74.0
+theme_override_fonts/font = ExtResource("4_ch25t")
+theme_override_font_sizes/font_size = 20
+text = "₱00"
+
+[node name="StatusIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier4" unique_id=1156166288]
+layout_mode = 0
+offset_left = 719.0
+offset_top = 18.0
+offset_right = 846.0
+offset_bottom = 65.0
+texture = ExtResource("12_ch25t")
+expand_mode = 1
+
+[node name="StatusLabel" type="Label" parent="ColorRect/Board/TierList/Tier4/StatusIcon" unique_id=593694441]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 7.0
+offset_right = 115.0
+offset_bottom = 38.0
+theme_override_fonts/font = ExtResource("11_i6txi")
+theme_override_font_sizes/font_size = 22
+text = "CURRENT"
+
+[node name="Tier5" type="TextureRect" parent="ColorRect/Board/TierList" unique_id=1779976161]
+custom_minimum_size = Vector2(882, 80)
+layout_mode = 2
+texture = ExtResource("10_ppsin")
+expand_mode = 1
+
+[node name="MedalIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier5" unique_id=66777989]
+layout_mode = 0
+offset_left = 58.0
+offset_top = -2.0
+offset_right = 138.0
+offset_bottom = 78.0
+texture = ExtResource("16_sk4wk")
+expand_mode = 1
+
+[node name="NameLabel" type="Label" parent="ColorRect/Board/TierList/Tier5" unique_id=1219581075]
+layout_mode = 0
+offset_left = 202.0
+offset_top = 18.0
+offset_right = 484.0
+offset_bottom = 63.0
+theme_override_fonts/font = ExtResource("11_i6txi")
+theme_override_font_sizes/font_size = 29
+text = "Alamat ng Kanto"
+
+[node name="PesoIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier5" unique_id=1633342517]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 0.35700002
+offset_left = 573.0
+offset_top = 15.0
+offset_right = 613.0
+offset_bottom = 35.008
+texture = ExtResource("7_ydboo")
+expand_mode = 1
+
+[node name="ReqLabel" type="Label" parent="ColorRect/Board/TierList/Tier5" unique_id=1347162403]
+layout_mode = 0
+offset_left = 632.0
+offset_top = 23.0
+offset_right = 697.0
+offset_bottom = 74.0
+theme_override_fonts/font = ExtResource("4_ch25t")
+theme_override_font_sizes/font_size = 20
+text = "₱00"
+
+[node name="StatusIcon" type="TextureRect" parent="ColorRect/Board/TierList/Tier5" unique_id=1446418034]
+layout_mode = 0
+offset_left = 719.0
+offset_top = 18.0
+offset_right = 846.0
+offset_bottom = 65.0
+texture = ExtResource("12_ch25t")
+expand_mode = 1
+
+[node name="StatusLabel" type="Label" parent="ColorRect/Board/TierList/Tier5/StatusIcon" unique_id=1392331882]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 7.0
+offset_right = 115.0
+offset_bottom = 38.0
+theme_override_fonts/font = ExtResource("11_i6txi")
+theme_override_font_sizes/font_size = 22
+text = "CURRENT"

@@ -1,0 +1,302 @@
+[gd_scene format=3 uid="uid://dyia2wklyw3kl"]
+
+[ext_resource type="Script" uid="uid://eacg8pore6b" path="res://scripts/main_menu.gd" id="1_svtp6"]
+[ext_resource type="Texture2D" uid="uid://dwx2iytxg1h65" path="res://assets/emptybackground.png" id="2_1dfpl"]
+[ext_resource type="Texture2D" uid="uid://dgmodw1ocxda0" path="res://assets/title_text.png" id="3_qywvv"]
+[ext_resource type="Texture2D" uid="uid://b7reqgy8kaahu" path="res://assets/start_btn.png" id="4_3wgol"]
+[ext_resource type="Texture2D" uid="uid://dm26yl4ewd1ho" path="res://assets/howtoplay_btn.png" id="5_1acrt"]
+[ext_resource type="Texture2D" uid="uid://bnp2ro0c431vf" path="res://assets/exit_btn.png" id="6_vr8o3"]
+[ext_resource type="Texture2D" uid="uid://ekt36krlicbx" path="res://assets/focused_set.png" id="7_1a85y"]
+[ext_resource type="Texture2D" uid="uid://dscndjw277cox" path="res://assets/coin_collection_.png" id="8_hl5e0"]
+[ext_resource type="Texture2D" uid="uid://d1jgv5m5agbu7" path="res://assets/exp_icon.png" id="9_engjn"]
+[ext_resource type="Texture2D" uid="uid://btdejael06v4b" path="res://assets/quest_btn.png" id="10_6h3lr"]
+[ext_resource type="Texture2D" uid="uid://dgmtloht0cy7e" path="res://assets/pressed_mission.png" id="11_dj67d"]
+[ext_resource type="Texture2D" uid="uid://c7ppo8ljlev7" path="res://assets/mission_hover.png" id="12_6vcge"]
+[ext_resource type="Texture2D" uid="uid://dmmfvppmoeueo" path="res://assets/focus_mission.png" id="13_ip0br"]
+[ext_resource type="Texture2D" uid="uid://coni8bq3x612a" path="res://assets/achievement_btn.png" id="14_xyero"]
+[ext_resource type="Texture2D" uid="uid://b7c4ilyaqvbt3" path="res://assets/ranking_pressed.png" id="15_tcusk"]
+[ext_resource type="Texture2D" uid="uid://bvb7l6noxj5q4" path="res://assets/ranking_hover.png" id="16_4puye"]
+[ext_resource type="Texture2D" uid="uid://crtpbplnpjxwq" path="res://assets/collection_btn.png" id="17_q13xq"]
+[ext_resource type="Texture2D" uid="uid://cyplmbw55pfoi" path="res://assets/collection_pressed.png" id="18_u43bj"]
+[ext_resource type="Texture2D" uid="uid://dueh4brvkev0i" path="res://assets/collection_hover.png" id="19_jvjdd"]
+[ext_resource type="Texture2D" uid="uid://bev62elilxtv8" path="res://assets/empty_box.png" id="20_yxnar"]
+[ext_resource type="Texture2D" uid="uid://ck5htewuui0t" path="res://assets/design_icon.png" id="21_eku7s"]
+[ext_resource type="Texture2D" uid="uid://c4a4qbe1ksnrm" path="res://assets/drinks_icon.png" id="22_c6nra"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2gmkp"]
+bg_color = Color(0.84313726, 0.32156864, 0.06666667, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wu84c"]
+bg_color = Color(0.670113, 0.2454609, 0.0312383, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8ln24"]
+bg_color = Color(0.43410772, 0.14732257, 0.011474997, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rtw2f"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_rtw2f"]
+load_path = "res://.godot/imported/setting_btn.png-71ab01fec1be8c20d128d4e52815dc02.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_8ln24"]
+load_path = "res://.godot/imported/pressed_icon.png-93dcc0097c27a78aa7614ba9a3bfd10a.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_oa1go"]
+load_path = "res://.godot/imported/hover_icon.png-07a40106f98eea7ac39454451950f30c.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xnecj"]
+texture = ExtResource("8_hl5e0")
+texture_margin_left = 20.0
+texture_margin_top = 20.0
+texture_margin_right = 20.0
+texture_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tbmy8"]
+texture = ExtResource("9_engjn")
+
+[node name="MainMenu" type="Control" unique_id=770867698]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1536.0
+offset_bottom = 1024.0
+script = ExtResource("1_svtp6")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1175898255]
+layout_mode = 0
+offset_right = 1536.0
+offset_bottom = 1024.0
+texture = ExtResource("2_1dfpl")
+
+[node name="Title" type="TextureRect" parent="." unique_id=535180883]
+layout_mode = 0
+offset_left = 504.0
+offset_top = 101.0
+offset_right = 1012.0
+offset_bottom = 314.0
+texture = ExtResource("3_qywvv")
+
+[node name="MainMenuButtonsContainer" type="VBoxContainer" parent="." unique_id=1359458402]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -269.5
+offset_top = -160.0
+offset_right = 269.5
+offset_bottom = 160.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 11
+
+[node name="StartaGame_btn" type="Button" parent="MainMenuButtonsContainer" unique_id=158763591]
+custom_minimum_size = Vector2(520, 90)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_2gmkp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wu84c")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8ln24")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_rtw2f")
+icon = ExtResource("4_3wgol")
+
+[node name="StartaGame" type="Label" parent="MainMenuButtonsContainer/StartaGame_btn" unique_id=575529872]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 42
+text = "START A GAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HowToPlay_btn" type="Button" parent="MainMenuButtonsContainer" unique_id=1656066233]
+custom_minimum_size = Vector2(520, 90)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_2gmkp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wu84c")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8ln24")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_rtw2f")
+icon = ExtResource("5_1acrt")
+
+[node name="HowToPlay" type="Label" parent="MainMenuButtonsContainer/HowToPlay_btn" unique_id=257760234]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 42
+text = "HOW TO PLAY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Exit_btn" type="Button" parent="MainMenuButtonsContainer" unique_id=48048089]
+custom_minimum_size = Vector2(520, 90)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_2gmkp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wu84c")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8ln24")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_rtw2f")
+icon = ExtResource("6_vr8o3")
+
+[node name="Exit" type="Label" parent="MainMenuButtonsContainer/Exit_btn" unique_id=1884884573]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 42
+text = "EXIT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SettingsButton" type="TextureButton" parent="." unique_id=2119884512]
+layout_mode = 0
+offset_left = 1401.0
+offset_top = 18.0
+offset_right = 1507.0
+offset_bottom = 117.0
+texture_normal = SubResource("CompressedTexture2D_rtw2f")
+texture_pressed = SubResource("CompressedTexture2D_8ln24")
+texture_hover = SubResource("CompressedTexture2D_oa1go")
+texture_focused = ExtResource("7_1a85y")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="CoinDisplay" type="PanelContainer" parent="." unique_id=35518756]
+custom_minimum_size = Vector2(300, 80)
+layout_mode = 0
+offset_left = 1041.0
+offset_top = 25.0
+offset_right = 1341.0
+offset_bottom = 105.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_xnecj")
+
+[node name="Money_Amount" type="Label" parent="CoinDisplay" unique_id=823343396]
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "₱ 0"
+horizontal_alignment = 1
+
+[node name="EXP Bar" type="PanelContainer" parent="." unique_id=332756657]
+custom_minimum_size = Vector2(400, 90)
+layout_mode = 0
+offset_left = 77.0
+offset_top = 34.0
+offset_right = 377.0
+offset_bottom = 121.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_tbmy8")
+
+[node name="AmountExp" type="Label" parent="EXP Bar" unique_id=1248483838]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 34
+text = "0/100"
+horizontal_alignment = 1
+
+[node name="SideMenuContainer" type="VBoxContainer" parent="." unique_id=1794641542]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_top = 280.0
+offset_right = -1086.0
+offset_bottom = -272.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 11
+
+[node name="DailyMission_btn" type="TextureButton" parent="SideMenuContainer" unique_id=1999181161]
+custom_minimum_size = Vector2(120, 150)
+layout_mode = 2
+texture_normal = ExtResource("10_6h3lr")
+texture_pressed = ExtResource("11_dj67d")
+texture_hover = ExtResource("12_6vcge")
+texture_focused = ExtResource("13_ip0br")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="MissionText" type="Label" parent="SideMenuContainer/DailyMission_btn" unique_id=1262322800]
+layout_mode = 0
+offset_left = 138.0
+offset_top = 49.0
+offset_right = 386.0
+offset_bottom = 96.0
+theme_override_font_sizes/font_size = 30
+text = "DAILY MISSION"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Ranking_btn" type="TextureButton" parent="SideMenuContainer" unique_id=1766495668]
+custom_minimum_size = Vector2(120, 150)
+layout_mode = 2
+texture_normal = ExtResource("14_xyero")
+texture_pressed = ExtResource("15_tcusk")
+texture_hover = ExtResource("16_4puye")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="RankingText" type="Label" parent="SideMenuContainer/Ranking_btn" unique_id=1906237791]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 49.0
+offset_right = 352.0
+offset_bottom = 96.0
+theme_override_font_sizes/font_size = 30
+text = "RANKING"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CollectionSkins_btn" type="TextureButton" parent="SideMenuContainer" unique_id=495117433]
+custom_minimum_size = Vector2(120, 150)
+layout_mode = 2
+texture_normal = ExtResource("17_q13xq")
+texture_pressed = ExtResource("18_u43bj")
+texture_hover = ExtResource("19_jvjdd")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="CollectionText" type="Label" parent="SideMenuContainer/CollectionSkins_btn" unique_id=374179587]
+layout_mode = 0
+offset_left = 129.0
+offset_top = 47.0
+offset_right = 377.0
+offset_bottom = 94.0
+theme_override_font_sizes/font_size = 30
+text = "COLLECTION"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EmptyBoard" type="TextureRect" parent="." unique_id=180044110]
+layout_mode = 0
+offset_left = 1139.0
+offset_top = 809.0
+offset_right = 1458.0
+offset_bottom = 946.0
+texture = ExtResource("20_yxnar")
+
+[node name="Design1" type="TextureRect" parent="EmptyBoard" unique_id=829526122]
+layout_mode = 0
+offset_left = 173.0
+offset_top = 14.0
+offset_right = 262.0
+offset_bottom = 115.0
+texture = ExtResource("21_eku7s")
+
+[node name="Design2" type="TextureRect" parent="EmptyBoard" unique_id=216223525]
+layout_mode = 0
+offset_left = 66.0
+offset_top = 14.0
+offset_right = 119.0
+offset_bottom = 107.0
+texture = ExtResource("22_c6nra")
+
+[connection signal="pressed" from="MainMenuButtonsContainer/StartaGame_btn" to="." method="_on_starta_game_btn_pressed"]
+[connection signal="pressed" from="MainMenuButtonsContainer/HowToPlay_btn" to="." method="_on_how_to_play_btn_pressed"]
+[connection signal="pressed" from="MainMenuButtonsContainer/Exit_btn" to="." method="_on_exit_btn_pressed"]

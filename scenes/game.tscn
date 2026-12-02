@@ -1,0 +1,169 @@
+[gd_scene format=3 uid="uid://cw06bflyomwrw"]
+
+[ext_resource type="Script" uid="uid://bwof8bajja2cf" path="res://scripts/game.gd" id="1_iywne"]
+[ext_resource type="Texture2D" uid="uid://de260fy7xk3o8" path="res://assets/backgroundgame.png" id="1_uwrxv"]
+[ext_resource type="Script" uid="uid://2n7b4m0s2r1d" path="res://scripts/customer_manager.gd" id="2_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://cd88p6wktb3j7" path="res://scenes/customer.tscn" id="2_lnu2h"]
+[ext_resource type="Texture2D" uid="uid://1ruv7trta3x6" path="res://assets/stall_default.png" id="2_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://p4ntlg5qxxbs" path="res://scenes/food_selection.tscn" id="6_p57ef"]
+[ext_resource type="PackedScene" uid="uid://cfxfqa8cw0vpx" path="res://scenes/game_settings.tscn" id="8_gee14"]
+[ext_resource type="PackedScene" uid="uid://dn420t43ycwg7" path="res://scenes/cashier_ui.tscn" id="9_0tnpc"]
+[ext_resource type="Texture2D" uid="uid://ekt36krlicbx" path="res://assets/focused_set.png" id="10_kvuet"]
+[ext_resource type="PackedScene" uid="uid://ie7prahhcwg" path="res://scenes/round_result.tscn" id="10_vtaks"]
+[ext_resource type="AudioStream" uid="uid://dks7u6vfyh84g" path="res://audio/game_bgm.mp3" id="11_kvpfn"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_u5sy4"]
+load_path = "res://.godot/imported/setting_btn.png-71ab01fec1be8c20d128d4e52815dc02.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gee14"]
+load_path = "res://.godot/imported/pressed_icon.png-93dcc0097c27a78aa7614ba9a3bfd10a.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0tnpc"]
+load_path = "res://.godot/imported/hover_icon.png-07a40106f98eea7ac39454451950f30c.ctex"
+
+[node name="Game" type="Node2D" unique_id=1418808863]
+script = ExtResource("1_iywne")
+
+[node name="backgroundImage" type="TextureRect" parent="." unique_id=410626759]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = -7.0
+offset_right = 1530.0
+offset_bottom = 1079.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_uwrxv")
+
+[node name="CustomerManager" type="Node2D" parent="." unique_id=911844135]
+script = ExtResource("2_lbhrr")
+customer_scene = ExtResource("2_lnu2h")
+
+[node name="position1" type="Node2D" parent="CustomerManager" unique_id=377953460]
+position = Vector2(1278, 636)
+
+[node name="position2" type="Node2D" parent="CustomerManager" unique_id=1872944798]
+position = Vector2(902, 653)
+
+[node name="position3" type="Node2D" parent="CustomerManager" unique_id=205018652]
+position = Vector2(499, 636)
+
+[node name="position4" type="Node2D" parent="CustomerManager" unique_id=2118563090]
+position = Vector2(211, 640)
+
+[node name="stall" type="TextureRect" parent="." unique_id=2013995458]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -6.0
+offset_top = -10.0
+offset_right = 1530.0
+offset_bottom = 1045.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_yqjtg")
+expand_mode = 1
+
+[node name="RoundLabel" type="Label" parent="." unique_id=1180148719]
+offset_left = 700.0
+offset_top = 20.0
+offset_right = 764.0
+offset_bottom = 43.0
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 32
+text = "Round 1"
+
+[node name="CustomerLabel" type="Label" parent="." unique_id=814347862]
+offset_left = 350.0
+offset_top = 20.0
+offset_right = 399.0
+offset_bottom = 65.0
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 32
+text = "0/5"
+
+[node name="MoneyLabel" type="Label" parent="." unique_id=460105175]
+offset_left = 950.0
+offset_top = 20.0
+offset_right = 1051.0
+offset_bottom = 65.0
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 32
+text = "EARN: "
+
+[node name="FoodDisplay" type="Node2D" parent="." unique_id=648694996]
+
+[node name="slot1" type="Marker2D" parent="FoodDisplay" unique_id=1307119562]
+position = Vector2(138, 795)
+
+[node name="slot2" type="Marker2D" parent="FoodDisplay" unique_id=670937036]
+position = Vector2(300, 725)
+
+[node name="slot3" type="Marker2D" parent="FoodDisplay" unique_id=817523357]
+position = Vector2(431, 810)
+
+[node name="slot4" type="Marker2D" parent="FoodDisplay" unique_id=468223092]
+position = Vector2(605, 731)
+
+[node name="slot5" type="Marker2D" parent="FoodDisplay" unique_id=1845334326]
+position = Vector2(770, 810)
+
+[node name="DrinkDisplay" type="Node2D" parent="." unique_id=433741179]
+
+[node name="drinks1" type="Marker2D" parent="DrinkDisplay" unique_id=1391882321]
+position = Vector2(1371, 654)
+scale = Vector2(2.3, 2.8)
+
+[node name="DessertDisplay" type="Node2D" parent="." unique_id=2111719205]
+
+[node name="Dessert1" type="Marker2D" parent="DessertDisplay" unique_id=1566089260]
+position = Vector2(960, 721)
+
+[node name="dessert2" type="Marker2D" parent="DessertDisplay" unique_id=1175083185]
+position = Vector2(1108, 819)
+
+[node name="CashierUI" parent="." unique_id=938923992 instance=ExtResource("9_0tnpc")]
+visible = false
+offset_left = 507.0
+offset_top = 319.0
+offset_right = 2043.0
+offset_bottom = 1343.0
+scale = Vector2(0.5, 0.5)
+
+[node name="FoodSelection" parent="." unique_id=1351434332 instance=ExtResource("6_p57ef")]
+z_index = 20
+offset_right = 1536.0
+offset_bottom = 1024.0
+
+[node name="GameSetting" type="TextureButton" parent="." unique_id=632629650]
+offset_left = 1395.0
+offset_top = 8.0
+offset_right = 1501.0
+offset_bottom = 107.0
+texture_normal = SubResource("CompressedTexture2D_u5sy4")
+texture_pressed = SubResource("CompressedTexture2D_gee14")
+texture_hover = SubResource("CompressedTexture2D_0tnpc")
+texture_focused = ExtResource("10_kvuet")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="GameSettings" parent="." unique_id=1142052756 instance=ExtResource("8_gee14")]
+visible = false
+offset_left = -15.0
+offset_top = -39.0
+offset_right = -15.0
+offset_bottom = -39.0
+
+[node name="RoundResult" parent="." unique_id=305029231 instance=ExtResource("10_vtaks")]
+visible = false
+offset_right = 1536.0
+offset_bottom = 1024.0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=625614300]
+stream = ExtResource("11_kvpfn")
+autoplay = true
+bus = &"Music"

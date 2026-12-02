@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://cd88p6wktb3j7"]
+
+[ext_resource type="Texture2D" uid="uid://b1fr0nb0myjsl" path="res://assets/character1.png" id="1_ktfjk"]
+[ext_resource type="Script" uid="uid://hfeei4c618y6" path="res://scripts/customer.gd" id="1_xss0h"]
+[ext_resource type="FontFile" uid="uid://cflke158fsm0y" path="res://font/Silkscreen-Regular.ttf" id="3_qqxhk"]
+[ext_resource type="Texture2D" uid="uid://c7y87m8l15ptt" path="res://assets/progress_bar.png" id="3_rjbu2"]
+[ext_resource type="Texture2D" uid="uid://j2s2yc2nxm8k" path="res://assets/progress_active_bar.png" id="4_qqxhk"]
+
+[sub_resource type="Animation" id="Animation_xss0h"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(757, 509)]
+}
+
+[sub_resource type="Animation" id="Animation_ktfjk"]
+resource_name = "idle"
+length = 1.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(757, 509), Vector2(757, 501), Vector2(757, 509), Vector2(757, 509)]
+}
+
+[sub_resource type="Animation" id="Animation_8qg4y"]
+resource_name = "walk"
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.18, 0.3, 0.43333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(757, 495), Vector2(757, 506), Vector2(757, 509), Vector2(757, 509)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xss0h"]
+_data = {
+&"RESET": SubResource("Animation_xss0h"),
+&"idle": SubResource("Animation_ktfjk"),
+&"walk": SubResource("Animation_8qg4y")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qqxhk"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="customer" type="Node2D" unique_id=2026723116]
+script = ExtResource("1_xss0h")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1654956958]
+position = Vector2(757, 509)
+scale = Vector2(2, 2)
+texture = ExtResource("1_ktfjk")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1338263478]
+libraries/ = SubResource("AnimationLibrary_xss0h")
+
+[node name="PatienceTimer" type="Timer" parent="." unique_id=1077872040]
+wait_time = 20.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=688014239]
+z_index = 10
+z_as_relative = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 691.0
+offset_right = 845.0
+offset_bottom = 23.0
+grow_horizontal = 2
+mouse_filter = 2
+
+[node name="GreetLabel" type="Label" parent="VBoxContainer" unique_id=1584267619]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_qqxhk")
+theme_override_styles/normal = SubResource("StyleBoxFlat_qqxhk")
+
+[node name="ProgressBar" type="TextureProgressBar" parent="VBoxContainer" unique_id=1987337755]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+mouse_filter = 2
+nine_patch_stretch = true
+texture_under = ExtResource("3_rjbu2")
+texture_progress = ExtResource("4_qqxhk")
+
+[node name="ClickArea" type="TextureButton" parent="." unique_id=2114638848]
+offset_left = 620.0
+offset_top = 120.0
+offset_right = 664.0
+offset_bottom = 161.0
+ignore_texture_size = true
+stretch_mode = 0

@@ -1,0 +1,349 @@
+[gd_scene format=3 uid="uid://7q8w302e0d7j"]
+
+[ext_resource type="Texture2D" uid="uid://d00l5k5dst557" path="res://assets/level_pop.png" id="1_gu52r"]
+[ext_resource type="Script" uid="uid://cj7xqm3gbmtlf" path="res://scripts/level_up_popup.gd" id="1_kitj7"]
+[ext_resource type="FontFile" uid="uid://o64lgo3fe1pc" path="res://font/Silkscreen-Bold.ttf" id="2_142je"]
+[ext_resource type="Texture2D" uid="uid://be6lkfp6d8byy" path="res://assets/HeadBanner.png" id="3_jc0g1"]
+[ext_resource type="Texture2D" uid="uid://du21b58qt54k0" path="res://assets/exit_mission.png" id="4_am0wv"]
+[ext_resource type="Texture2D" uid="uid://yvgsnorrlrsy" path="res://assets/del_pressed.png" id="5_p7lwv"]
+[ext_resource type="Texture2D" uid="uid://db3tmp4xkhi3m" path="res://assets/del_hover.png" id="6_kitj7"]
+[ext_resource type="Texture2D" uid="uid://c0pc0objmmgjj" path="res://assets/goldboard_level.png" id="7_nht5g"]
+[ext_resource type="Texture2D" uid="uid://c5v2iiqpra15o" path="res://assets/off_equip.png" id="8_t8okf"]
+[ext_resource type="Texture2D" uid="uid://b37441w6pro8b" path="res://assets/stall1_skin.png" id="9_aa412"]
+[ext_resource type="Texture2D" uid="uid://b36cmyx8p8v7u" path="res://assets/continue_board.png" id="10_kitj7"]
+[ext_resource type="Texture2D" uid="uid://cxis82eh2eoe" path="res://assets/continue_pressd.png" id="11_nht5g"]
+[ext_resource type="Texture2D" uid="uid://drdomd1sjpkab" path="res://assets/continue_hover.png" id="12_t8okf"]
+[ext_resource type="Texture2D" uid="uid://cfj42dmk7xs4r" path="res://assets/play_continue.png" id="14_ubx6b"]
+
+[node name="LevelUpPopup" type="Control" unique_id=882484706]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kitj7")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2108979679]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Board" type="NinePatchRect" parent="." unique_id=341990813]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.142
+anchor_top = 0.109000005
+anchor_right = 0.142
+anchor_bottom = 0.109000005
+offset_left = -0.11199951
+offset_top = 0.38399506
+offset_right = 1099.888
+offset_bottom = 800.384
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_gu52r")
+patch_margin_left = 32
+patch_margin_top = 32
+patch_margin_right = 32
+patch_margin_bottom = 32
+
+[node name="Label" type="Label" parent="Board" unique_id=1847434090]
+layout_mode = 0
+offset_left = 82.0
+offset_top = 117.0
+offset_right = 1038.0
+offset_bottom = 158.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_142je")
+theme_override_font_sizes/font_size = 32
+text = "You Unlocked new items for your stall!"
+
+[node name="HeaderBanner" type="NinePatchRect" parent="Board" unique_id=2044557083]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -400.0
+offset_top = -39.0
+offset_right = 400.0
+offset_bottom = 81.0
+grow_horizontal = 2
+texture = ExtResource("3_jc0g1")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="HeaderLabel" type="Label" parent="Board/HeaderBanner" unique_id=662156642]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -343.0
+offset_top = 28.0
+offset_right = 351.0
+offset_bottom = 124.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_142je")
+theme_override_font_sizes/font_size = 47
+text = "LEVEL UP! - LEVEL 00"
+
+[node name="Close_btn" type="TextureButton" parent="Board" unique_id=762361329]
+layout_mode = 0
+offset_left = 982.0
+offset_top = -35.0
+offset_right = 1116.0
+offset_bottom = 98.0
+texture_normal = ExtResource("4_am0wv")
+texture_pressed = ExtResource("5_p7lwv")
+texture_hover = ExtResource("6_kitj7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="CardsRow" type="HBoxContainer" parent="Board" unique_id=617840993]
+custom_minimum_size = Vector2(352, 445)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -501.0
+offset_top = -222.5
+offset_right = 501.0
+offset_bottom = 222.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 13
+
+[node name="Card1" type="TextureRect" parent="Board/CardsRow" unique_id=136916873]
+custom_minimum_size = Vector2(322, 445)
+layout_mode = 2
+texture = ExtResource("7_nht5g")
+expand_mode = 1
+
+[node name="Action_btn" type="TextureRect" parent="Board/CardsRow/Card1" unique_id=1162965385]
+layout_mode = 0
+offset_left = 65.5
+offset_top = 18.0
+offset_right = 272.5
+offset_bottom = 69.0
+texture = ExtResource("8_t8okf")
+expand_mode = 1
+
+[node name="Action_Label" type="Label" parent="Board/CardsRow/Card1/Action_btn" unique_id=1960388863]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -79.5
+offset_top = -19.5
+offset_right = 79.5
+offset_bottom = 35.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_142je")
+theme_override_font_sizes/font_size = 24
+text = "NEW FOOD"
+horizontal_alignment = 1
+
+[node name="ItemIcon" type="TextureRect" parent="Board/CardsRow/Card1" unique_id=90287380]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -104.0
+offset_top = -131.0
+offset_right = 96.0
+offset_bottom = 29.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("9_aa412")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SkinLabel" type="Label" parent="Board/CardsRow/Card1" unique_id=1657145652]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 345.5
+offset_right = 263.0
+offset_bottom = 379.5
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.6901961, 0.38431373, 0.72156864, 1)
+theme_override_fonts/font = ExtResource("2_142je")
+theme_override_font_sizes/font_size = 19
+text = "TEMPURA"
+horizontal_alignment = 1
+
+[node name="Card2" type="TextureRect" parent="Board/CardsRow" unique_id=1253607010]
+custom_minimum_size = Vector2(322, 445)
+layout_mode = 2
+texture = ExtResource("7_nht5g")
+expand_mode = 1
+
+[node name="Action_btn" type="TextureRect" parent="Board/CardsRow/Card2" unique_id=2001270057]
+layout_mode = 0
+offset_left = 65.5
+offset_top = 18.0
+offset_right = 272.5
+offset_bottom = 69.0
+texture = ExtResource("8_t8okf")
+expand_mode = 1
+
+[node name="Action_Label" type="Label" parent="Board/CardsRow/Card2/Action_btn" unique_id=548478018]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -79.5
+offset_top = -19.5
+offset_right = 79.5
+offset_bottom = 35.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_142je")
+theme_override_font_sizes/font_size = 24
+text = "NEW FOOD"
+horizontal_alignment = 1
+
+[node name="ItemIcon" type="TextureRect" parent="Board/CardsRow/Card2" unique_id=358958042]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -104.0
+offset_top = -131.0
+offset_right = 96.0
+offset_bottom = 29.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("9_aa412")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SkinLabel" type="Label" parent="Board/CardsRow/Card2" unique_id=1564678211]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 345.5
+offset_right = 263.0
+offset_bottom = 379.5
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.6901961, 0.38431373, 0.72156864, 1)
+theme_override_fonts/font = ExtResource("2_142je")
+theme_override_font_sizes/font_size = 19
+text = "TEMPURA"
+horizontal_alignment = 1
+
+[node name="Card3" type="TextureRect" parent="Board/CardsRow" unique_id=1931541874]
+custom_minimum_size = Vector2(322, 445)
+layout_mode = 2
+texture = ExtResource("7_nht5g")
+expand_mode = 1
+
+[node name="Action_btn" type="TextureRect" parent="Board/CardsRow/Card3" unique_id=602714743]
+layout_mode = 0
+offset_left = 65.5
+offset_top = 18.0
+offset_right = 272.5
+offset_bottom = 69.0
+texture = ExtResource("8_t8okf")
+expand_mode = 1
+
+[node name="Action_Label" type="Label" parent="Board/CardsRow/Card3/Action_btn" unique_id=1033136711]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -79.5
+offset_top = -19.5
+offset_right = 79.5
+offset_bottom = 35.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_142je")
+theme_override_font_sizes/font_size = 24
+text = "NEW FOOD"
+horizontal_alignment = 1
+
+[node name="ItemIcon" type="TextureRect" parent="Board/CardsRow/Card3" unique_id=1522278725]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -104.0
+offset_top = -131.0
+offset_right = 96.0
+offset_bottom = 29.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("9_aa412")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SkinLabel" type="Label" parent="Board/CardsRow/Card3" unique_id=227316385]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 345.5
+offset_right = 263.0
+offset_bottom = 379.5
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.6901961, 0.38431373, 0.72156864, 1)
+theme_override_fonts/font = ExtResource("2_142je")
+theme_override_font_sizes/font_size = 19
+text = "TEMPURA"
+horizontal_alignment = 1
+
+[node name="Continue_btn" type="TextureButton" parent="Board" unique_id=942010294]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -250.0
+offset_top = -143.0
+offset_right = 250.0
+offset_bottom = -33.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = ExtResource("10_kitj7")
+texture_pressed = ExtResource("11_nht5g")
+texture_hover = ExtResource("12_t8okf")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="BtnLabel" type="Label" parent="Board/Continue_btn" unique_id=462182250]
+layout_mode = 0
+offset_left = 103.99997
+offset_top = 16.999998
+offset_right = 473.0
+offset_bottom = 86.0
+theme_override_fonts/font = ExtResource("2_142je")
+theme_override_font_sizes/font_size = 46
+text = "Continue"
+horizontal_alignment = 1
+
+[node name="ContinueIcon" type="TextureRect" parent="Board/Continue_btn" unique_id=1607964844]
+layout_mode = 0
+offset_left = 67.000015
+offset_top = 22.0
+offset_right = 127.000015
+offset_bottom = 82.0
+texture = ExtResource("14_ubx6b")
+expand_mode = 1
